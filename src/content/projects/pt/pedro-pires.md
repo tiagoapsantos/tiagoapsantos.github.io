@@ -12,15 +12,15 @@ images:
   - src: /images/projects/pedro-pires/home.webp
     width: 1425
     height: 904
-    alt: "Homepage de Pedro Pires com navegação e composição de cinco painéis ilustrados."
+    alt: "Homepage de Pedro Pires com navegação e banner de cinco tiras verticais ilustradas sobre fundo carvão."
   - src: /images/projects/pedro-pires/gallery.webp
     width: 1425
     height: 918
     alt: "Galeria de Pedro Pires com filtros por categoria e duas ilustrações de banda desenhada."
   - src: /images/projects/pedro-pires/mobile.webp
     width: 375
-    height: 3906
-    alt: "Homepage publicada em mobile, com navegação bilingue e imagem dos cinco painéis."
+    height: 4480
+    alt: "Homepage publicada em mobile, com navegação bilingue, banner de cinco tiras ilustradas, selecção de obras e contacto."
 ---
 
 ## Contexto e objetivo
@@ -33,7 +33,7 @@ Desenvolvi um website profissional para apresentar o trabalho do ilustrador **Pe
 
 ## Interface e percurso
 
-A identidade Dark Graphic Novel combina fundo escuro e tipografia Bebas Neue e Space Grotesk. A Homepage abre com uma composição de cinco painéis ilustrados e uma seleção de imagens. A galeria reúne **81 obras**, com filtros por categoria e visualização ampliada nas proporções originais.
+A identidade Dark Graphic Novel combina fundo escuro e tipografia Bebas Neue e Space Grotesk. A Homepage abre com um banner de cinco tiras ilustradas, cada uma ligada à sua categoria na galeria, seguido de uma apresentação, uma seleção de imagens e um convite ao contacto. A galeria reúne **81 obras**, com filtros por categoria e visualização ampliada nas proporções originais.
 
 O visitante pode alternar PT/EN mantendo a página, seleccionar uma categoria e navegar nas ilustrações ampliadas com as setas do teclado. Escape fecha a visualização e o foco regressa à imagem de origem. O layout adapta-se a desktop, tablet e mobile.
 

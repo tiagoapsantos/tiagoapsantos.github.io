@@ -12,15 +12,15 @@ images:
   - src: /images/projects/pedro-pires/home.webp
     width: 1425
     height: 904
-    alt: "Pedro Pires homepage with navigation and a composition of five illustrated panels."
+    alt: "Pedro Pires homepage with navigation and a banner of five vertical illustrated strips on a charcoal background."
   - src: /images/projects/pedro-pires/gallery.webp
     width: 1425
     height: 918
     alt: "Pedro Pires gallery with category filters and two comic illustrations."
   - src: /images/projects/pedro-pires/mobile.webp
     width: 375
-    height: 3906
-    alt: "Published mobile Homepage with bilingual navigation and the five-panel composition."
+    height: 4480
+    alt: "Published mobile Homepage with bilingual navigation, a banner of five illustrated strips, selected works and contact."
 ---
 
 ## Context and objective
@@ -33,7 +33,7 @@ I developed a professional website to present illustrator **Pedro Pires’s** wo
 
 ## Interface and visitor journey
 
-The Dark Graphic Novel identity combines a dark background with Bebas Neue and Space Grotesk. The Homepage opens with a composition of five illustrated panels and a selection of images. The gallery contains **81 works**, with category filters and enlarged viewing at the original proportions.
+The Dark Graphic Novel identity combines a dark background with Bebas Neue and Space Grotesk. The Homepage opens with a banner of five illustrated strips, each linking to its gallery category, followed by an introduction, a selection of images and an invitation to get in touch. The gallery contains **81 works**, with category filters and enlarged viewing at the original proportions.
 
 Visitors can switch PT/EN while staying on the equivalent page, select a category and use arrow keys to browse enlarged illustrations. Escape closes the viewer and restores focus to the original image. The layout adapts to desktop, tablet and mobile.
 

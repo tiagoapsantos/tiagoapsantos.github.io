@@ -13,11 +13,11 @@ tags:
   - localStorage
   - Node.js
 images:
-  - src: /images/projects/pauta-editor.jpg
+  - src: /images/projects/pauta-editor.webp
     width: 1440
     height: 2400
     alt: "Editor do Pauta com conteúdo fictício, modelos determinísticos sem IA generativa, estado Planeado, data prevista e exportação TXT."
-  - src: /images/projects/pauta-library.jpg
+  - src: /images/projects/pauta-library.webp
     width: 1440
     height: 2400
     alt: "Biblioteca do Pauta com conteúdo fictício planeado, pesquisa, filtros de canal e estado, ordenação, seleção CSV e ações de gestão."

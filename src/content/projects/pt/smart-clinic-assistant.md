@@ -12,15 +12,15 @@ tags:
   - CSS
   - localStorage
 images:
-  - src: /images/projects/smart-clinic-form.jpg
+  - src: /images/projects/smart-clinic-form.webp
     width: 1440
     height: 1800
     alt: "Formulário público de simulação com selector de pessoa fictícia, contactos e mensagem fixos, serviço, data e hora, e aviso de que não cria marcações reais."
-  - src: /images/projects/smart-clinic-dashboard.jpg
+  - src: /images/projects/smart-clinic-dashboard.webp
     width: 1440
     height: 1800
     alt: "Dashboard da demonstração pública com quatro pedidos fictícios, contadores, pesquisa, filtro de estado e controlos de detalhe, alteração e remoção."
-  - src: /images/projects/smart-clinic-detail.jpg
+  - src: /images/projects/smart-clinic-detail.webp
     width: 1440
     height: 1800
     alt: "Detalhe completo do pedido fictício de Ana Demonstração, com contacto e mensagem predefinidos, disponibilidade e estado, sobre o dashboard."

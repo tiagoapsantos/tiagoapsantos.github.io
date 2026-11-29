@@ -13,15 +13,15 @@ tags:
   - localStorage
   - Testes automatizados
 images:
-  - src: /images/projects/myjobs-dashboard.jpg
+  - src: /images/projects/myjobs-dashboard.webp
     width: 1440
     height: 1542
     alt: "Dashboard do MyJobs com quatro oportunidades no arquivo, três favoritos ativos, uma entrevista e atividade recente baseada em dados fictícios locais."
-  - src: /images/projects/myjobs-search.jpg
+  - src: /images/projects/myjobs-search.webp
     width: 1440
     height: 1031
     alt: "Pesquisa do MyJobs por Frontend, com filtros combináveis e um anúncio fictício de desenvolvimento Web."
-  - src: /images/projects/myjobs-applications.jpg
+  - src: /images/projects/myjobs-applications.webp
     width: 1440
     height: 1000
     alt: "Candidatura fictícia no MyJobs com estado Entrevista, notas editáveis, data de atualização e consulta do anúncio guardado."

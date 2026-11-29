@@ -13,11 +13,11 @@ tags:
   - SVG
   - Node.js
 images:
-  - src: /images/projects/prisma-dashboard.jpg
+  - src: /images/projects/prisma-dashboard.webp
     width: 1440
     height: 2400
     alt: "PRISMA overview with eight metrics, charts, channel comparisons and a table of seven fictional campaigns."
-  - src: /images/projects/prisma-filtered.jpg
+  - src: /images/projects/prisma-filtered.webp
     width: 1440
     height: 2400
     alt: "PRISMA with Paid search and Last 7 days filters applied, recalculated metrics and two campaigns sorted by name."

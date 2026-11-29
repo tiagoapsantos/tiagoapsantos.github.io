@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-interface Props { title: string; description: string; locale: 'pt' | 'en'; active?: string; alternateHref?: string; }
-const { title, description: descricaoCompleta, locale, active, alternateHref } = Astro.props;
+interface Props { title: string; description: string; locale: 'pt' | 'en'; active?: string; alternateHref?: string; noindex?: boolean; }
+const { title, description: descricaoCompleta, locale, active, alternateHref, noindex = false } = Astro.props;
 // O Google mostra cerca de 155 carateres: usa as frases que cabem ou corta numa palavra.
 const resumir = (texto: string, max = 155) => {
   if (texto.length <= max) return texto;
@@ -23,8 +23,9 @@ const routePath = pathname === baseRoot || pathname === base
     ? pathname.slice(baseRoot.length + 1).replace(/^\/+/, '')
     : pathname.replace(/^\/+/, '');
 const translatedPath = alternateHref ?? (locale === 'en' ? base + routePath.replace(/^en\//, '') : base + 'en/' + routePath);
-const translatedUrl = Astro.site ? new URL(translatedPath, Astro.site) : undefined;
-const canonical = Astro.site ? new URL(`${base}${routePath}`, Astro.site) : undefined;
+// Páginas sem endereço próprio (404) não têm canónico nem hreflang.
+const translatedUrl = !noindex && Astro.site ? new URL(translatedPath, Astro.site) : undefined;
+const canonical = !noindex && Astro.site ? new URL(`${base}${routePath}`, Astro.site) : undefined;
 const socialImage = Astro.site ? new URL(`${base}images/brand/social-card.png`, Astro.site) : undefined;
 const socialTitle = `${title} · Tiago Santos`;
 ---
@@ -44,6 +45,7 @@ const socialTitle = `${title} · Tiago Santos`;
     <meta name="twitter:title" content={socialTitle} />
     <meta name="twitter:description" content={description} />
     {socialImage && <meta name="twitter:image" content={socialImage} />}
+    {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#171c1a" />
     {canonical && <link rel="canonical" href={canonical} />}
     {canonical && translatedUrl && <><link rel="alternate" hreflang={locale === 'pt' ? 'pt-PT' : 'en'} href={canonical} /><link rel="alternate" hreflang={locale === 'pt' ? 'en' : 'pt-PT'} href={translatedUrl} /></>}

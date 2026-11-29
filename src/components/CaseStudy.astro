@@ -2,6 +2,8 @@
 import { render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/case-study.css';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 interface Props { project: CollectionEntry<'projects'>; alternateHref?: string; }
 const { project, alternateHref } = Astro.props;
 const { Content, headings } = await render(project);
@@ -12,6 +14,12 @@ const artistWebsite = project.data.translationKey === 'pedro-pires';
 const english = locale === 'en';
 const uniformScreenshots = ['marketing-dashboard', 'content-assistant', 'myjobs'].includes(project.data.translationKey ?? '');
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+// Variante de 800 px (`nome-800.webp`, ao lado do original) para ecrãs estreitos, quando existir.
+const narrowVariant = (src: string) => {
+  const variant = src.replace(/\.(webp|png|jpg)$/, '-800.webp');
+  return variant !== src && existsSync(path.join(process.cwd(), 'public', variant)) ? `${base}${variant.replace(/^\/+/, '')}` : undefined;
+};
+const imageSizes = '(max-width: 600px) calc(100vw - 36px), (max-width: 900px) calc(100vw - 80px), 860px';
 const projectsHref = `${base}${english ? 'en/' : ''}projects/`;
 const sections = headings.filter((heading) => heading.depth === 2);
 const captureIntro = artistWebsite
@@ -58,7 +66,7 @@ const captureIntro = artistWebsite
           {images.map((image, index) => <figure>
             <div class={uniformScreenshots ? 'screenshot-viewport' : undefined} tabindex={uniformScreenshots ? 0 : undefined} role={uniformScreenshots ? 'region' : undefined} aria-label={uniformScreenshots ? `${english ? 'Scrollable capture' : 'Captura com deslocamento'}: ${image.alt}` : undefined}>
             <a href={`${base}${image.src.replace(/^\/+/, '')}`} target="_blank" rel="noopener noreferrer" aria-label={`${english ? 'Open image' : 'Abrir imagem'}: ${image.alt}`}>
-              <img src={`${base}${image.src.replace(/^\/+/, '')}`} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
+              <img src={`${base}${image.src.replace(/^\/+/, '')}`} srcset={narrowVariant(image.src) && image.width ? `${narrowVariant(image.src)} 800w, ${base}${image.src.replace(/^\/+/, '')} ${image.width}w` : undefined} sizes={narrowVariant(image.src) && image.width ? imageSizes : undefined} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
             </a>
             </div>
             <figcaption><span class="project-index">{String(index + 1).padStart(2, '0')}</span> {image.alt}</figcaption>

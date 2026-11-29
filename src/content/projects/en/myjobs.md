@@ -13,15 +13,15 @@ tags:
   - localStorage
   - Automated tests
 images:
-  - src: /images/projects/myjobs-dashboard.jpg
+  - src: /images/projects/myjobs-dashboard.webp
     width: 1440
     height: 1542
     alt: "MyJobs dashboard with four archived opportunities, three active favorites, one interview and recent activity based on local fictional data."
-  - src: /images/projects/myjobs-search.jpg
+  - src: /images/projects/myjobs-search.webp
     width: 1440
     height: 1031
     alt: "MyJobs search for Frontend, with combined filters and one fictional web development listing."
-  - src: /images/projects/myjobs-applications.jpg
+  - src: /images/projects/myjobs-applications.webp
     width: 1440
     height: 1000
     alt: "Fictional MyJobs application with Interview status, editable notes, an update date and access to the saved listing."

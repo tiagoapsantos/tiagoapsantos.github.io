@@ -13,11 +13,11 @@ tags:
   - localStorage
   - Node.js
 images:
-  - src: /images/projects/pauta-editor.jpg
+  - src: /images/projects/pauta-editor.webp
     width: 1440
     height: 2400
     alt: "Pauta editor with fictional content, deterministic templates without generative AI, Planned status, a scheduled date and TXT export."
-  - src: /images/projects/pauta-library.jpg
+  - src: /images/projects/pauta-library.webp
     width: 1440
     height: 2400
     alt: "Pauta library with fictional planned content, search, channel and status filters, sorting, CSV selection and management actions."

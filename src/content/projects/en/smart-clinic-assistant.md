@@ -12,15 +12,15 @@ tags:
   - CSS
   - localStorage
 images:
-  - src: /images/projects/smart-clinic-form.jpg
+  - src: /images/projects/smart-clinic-form.webp
     width: 1440
     height: 1800
     alt: "Public simulation form with a fictional-person selector, fixed contact details and message, service, date and time, plus a notice that no real booking is created."
-  - src: /images/projects/smart-clinic-dashboard.jpg
+  - src: /images/projects/smart-clinic-dashboard.webp
     width: 1440
     height: 1800
     alt: "Public demo dashboard with four fictional requests, summary counts, search, a status filter and controls for details, status changes and deletion."
-  - src: /images/projects/smart-clinic-detail.jpg
+  - src: /images/projects/smart-clinic-detail.webp
     width: 1440
     height: 1800
     alt: "Complete details of Ana Demonstração's fictional request, with preset contact details and message, availability and status, over the dashboard."

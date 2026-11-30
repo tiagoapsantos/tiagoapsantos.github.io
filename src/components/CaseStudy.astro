@@ -12,7 +12,7 @@ const { locale, title, description, kind, tags, stack, images: todasImagens, vid
 const images = video && todasImagens ? todasImagens.filter((_, i) => i !== 1) : todasImagens;
 const artistWebsite = project.data.translationKey === 'pedro-pires';
 const english = locale === 'en';
-const uniformScreenshots = ['marketing-dashboard', 'content-assistant', 'myjobs'].includes(project.data.translationKey ?? '');
+const uniformScreenshots = ['marketing-dashboard', 'content-assistant'].includes(project.data.translationKey ?? '');
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 // Variante de 800 px (`nome-800.webp`, ao lado do original) para ecrãs estreitos, quando existir.
 const narrowVariant = (src: string) => {

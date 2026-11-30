@@ -34,20 +34,18 @@ export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
     'smart-clinic-assistant': 'demonstração de gestão de pedidos com pesquisa, filtros e estados.',
     'business-website': 'site de 4 páginas para um atelier fictício, com formulário validado.',
     'content-assistant': 'ferramenta de planeamento editorial, do briefing ao calendário.',
-    myjobs: 'organizador de candidaturas a emprego, com favoritos e registo de estados.',
   },
   en: {
     'frameflow-studio': 'a tool that animates still images and exports video.',
     'smart-clinic-assistant': 'a request-management demo with search, filters and statuses.',
     'business-website': 'a four-page website for a fictional studio, with a validated form.',
     'content-assistant': 'an editorial planning tool, from brief to calendar.',
-    myjobs: 'a job application organiser with favourites and status tracking.',
   },
 };
 
 export async function getProjects(locale: Locale) {
   const entries = await getCollection('projects', ({ data }) => data.locale === locale);
-  const order = [...highlightKeys, 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant', 'myjobs'];
+  const order = [...highlightKeys, 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
   const position = (entry: (typeof entries)[number]) => {
     const key = entry.data.translationKey ?? entry.id.split('/').at(-1);
     const index = key ? order.indexOf(key) : -1;

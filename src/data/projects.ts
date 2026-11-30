@@ -24,9 +24,30 @@ export async function getCaseStudyPages(locale: Locale) {
   });
 }
 
+// Projetos em destaque (grelha), por esta ordem. Os restantes aparecem em "Outros projetos".
+export const highlightKeys = ['pedro-pires', 'capitulo', 'cartaz', 'coreto', 'marketing-dashboard'];
+
+// Uma linha por projeto na lista "Outros projetos" (chave = translationKey ou slug).
+export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
+  pt: {
+    'frameflow-studio': 'ferramenta para animar imagens estáticas e exportar vídeo.',
+    'smart-clinic-assistant': 'demonstração de gestão de pedidos com pesquisa, filtros e estados.',
+    'business-website': 'site de 4 páginas para um atelier fictício, com formulário validado.',
+    'content-assistant': 'ferramenta de planeamento editorial, do briefing ao calendário.',
+    myjobs: 'organizador de candidaturas a emprego, com favoritos e registo de estados.',
+  },
+  en: {
+    'frameflow-studio': 'a tool that animates still images and exports video.',
+    'smart-clinic-assistant': 'a request-management demo with search, filters and statuses.',
+    'business-website': 'a four-page website for a fictional studio, with a validated form.',
+    'content-assistant': 'an editorial planning tool, from brief to calendar.',
+    myjobs: 'a job application organiser with favourites and status tracking.',
+  },
+};
+
 export async function getProjects(locale: Locale) {
   const entries = await getCollection('projects', ({ data }) => data.locale === locale);
-  const order = ['pedro-pires', 'capitulo', 'cartaz', 'coreto', 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'marketing-dashboard', 'content-assistant', 'myjobs'];
+  const order = [...highlightKeys, 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant', 'myjobs'];
   const position = (entry: (typeof entries)[number]) => {
     const key = entry.data.translationKey ?? entry.id.split('/').at(-1);
     const index = key ? order.indexOf(key) : -1;
@@ -35,6 +56,7 @@ export async function getProjects(locale: Locale) {
   entries.sort((a, b) => position(a) - position(b) || a.data.title.localeCompare(b.data.title, locale));
   return entries.map(({ id, data, body }) => ({
     slug: id.split('/').at(-1)?.replace(/\.md$/, '') ?? id,
+    key: data.translationKey ?? id.split('/').at(-1)?.replace(/\.md$/, '') ?? id,
     ...data,
     caseStudy: data.caseStudy && Boolean(body?.trim()),
   }));

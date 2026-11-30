@@ -5,8 +5,9 @@ title: Coreto
 translationKey: coreto
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/coreto-demo/
-description: Plataforma para bandas filarmónicas mostrarem as datas livres e receberem pedidos de orçamento de comissões de festas, com um painel simples para os dirigentes.
-tags: [Next.js, Payload CMS, TypeScript, SQLite, RGPD]
+description: "Plataforma onde bandas filarmónicas mostram datas livres e recebem pedidos de orçamento das comissões de festas."
+tags: ["Produto", "Experiência do utilizador", "RGPD", "Claude Code"]
+stack: ["Next.js", "Payload CMS", "TypeScript", "SQLite"]
 images:
   - src: /images/projects/coreto-site.webp
     width: 1600
@@ -17,6 +18,14 @@ images:
     height: 1054
     alt: Início do painel de um dirigente de banda, com os pedidos de orçamento por responder, as próximas datas ocupadas e os atalhos.
 ---
+
+## Em resumo
+
+**Problema:** as comissões de festas encontram bandas por contactos pessoais, e as bandas não têm onde mostrar as datas livres.
+
+**Workflow:** mapeei os dois públicos e as suas necessidades, desenhei o percurso do pedido de orçamento e um painel simples para quem não é técnico, com o RGPD considerado desde o início.
+
+**Resultado:** plataforma funcional com datas disponíveis, pedidos de orçamento e gestão pelas bandas.
 
 ## Contexto e objetivo
 

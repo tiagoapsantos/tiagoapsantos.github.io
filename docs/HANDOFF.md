@@ -7,7 +7,7 @@ Actualizado a 29/11/2026, no commit `4790bae` ("Feature Pedro Pires first on hom
 - Portfolio profissional bilingue (PT-PT principal, EN em `/en/`) de Tiago Santos: percurso, contacto, CV e projectos com estudos de caso.
 - Repositório: `https://github.com/tiagoapsantos/tiagoapsantos.github.io` (branch `main`).
 - Site: https://tiagoapsantos.github.io/ — publicado no GitHub Pages pelo workflow `.github/workflows/deploy.yml` a cada push para `main`.
-- Pasta local usada até agora: `E:\Projetos\portfolio`. O projecto `E:\Projetos\pedro-pires-portfolio` é independente: não o alterar durante tarefas do portfolio.
+- Pasta local: `E:\Backup-Tiago\Projetos\portfolio` (`E:\Projetos` foi só uma pasta de restauro). O projecto `E:\Backup-Tiago\Projetos\pedro-pires-portfolio` é independente: não o alterar durante tarefas do portfolio.
 
 ## 2. Começar noutra conta ou computador
 

@@ -1,11 +1,11 @@
 # Handoff para Claude Code — Portfolio de Tiago Santos
 
-Actualizado a 29/11/2026 (secções 1, 3, 4, 6 e 7). Este documento distingue **Confirmado** (ficheiros/estado local inspeccionados), **Histórico** (relatos e resultados desta conversa) e **Desconhecido** (não verificado nesta transferência). Voltar a confirmar estado e instruções antes de agir.
+Actualizado a 29/11/2026 (secções 1, 3, 4, 6 e 7) e a 30/11/2026 (reposicionamento: secções 1, 4 e 8). Este documento distingue **Confirmado** (ficheiros/estado local inspeccionados), **Histórico** (relatos e resultados desta conversa) e **Desconhecido** (não verificado nesta transferência). Voltar a confirmar estado e instruções antes de agir.
 
 ## 1. Identificação
 
 - **Confirmado:** `tiago-portfolio`, portfolio profissional bilingue PT-PT/EN de Tiago Santos; apresenta percurso, contacto, CV e projectos com estudos de caso. Objectivo: comunicação profissional clara, sem confundir experiência profissional com demonstrações pessoais.
-- **Caminho:** `E:\Projetos\portfolio`. Atenção: o workspace inicial da sessão apontava para `E:\Backup-Tiago\Projetos\portfolio`, uma localização diferente. O utilizador identificou repetidamente `E:\Projetos\portfolio` como projecto efectivo. Confirmar o caminho antes de trabalhar.
+- **Caminho:** `E:\Backup-Tiago\Projetos\portfolio`. Actualizado a 30/11/2026: a pasta principal é `E:\Backup-Tiago`; `E:\Projetos` foi apenas uma pasta de restauro após uma formatação e não deve ser usada.
 - **Git (confirmado a 29/11, após fetch):** `main`, HEAD `4790bae` (`Feature Pedro Pires first on homepage and projects`), igual a `origin/main`; `origin` é `https://github.com/tiagoapsantos/tiagoapsantos.github.io.git`. Branches locais `update/pedro-pires-homepage-captures`, `update/pedro-pires-home-thumbnail` e `update/pedro-pires-first` estão totalmente incluídos em `main` e podem ser apagados.
 - **Site:** https://tiagoapsantos.github.io/ ; Astro `site` configurado para esse domínio e `base: '/'`. GitHub Pages é publicado por `.github/workflows/deploy.yml` após push em `main`.
 
@@ -32,6 +32,7 @@ Actualizado a 29/11/2026 (secções 1, 3, 4, 6 e 7). Este documento distingue **
 
 ## 4. Estado actual
 
+- **Confirmado a 30/11 (branch `update/reposicionamento`, por commitar):** 5 destaques na grelha (Pedro Pires, Capítulo, Cartaz, Coreto, PRISMA); os outros 5 (FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, Pauta, MyJobs) numa lista «Outros projetos» na homepage e em /projects/, PT e EN. Build, `tsc --noEmit`, `verify-build.mjs` (724 verificações) e `git diff --check` passaram. Ver secção 8.
 - **Confirmado a 29/11:** 10 projectos por língua (verificador: 20 páginas de estudo de caso); ordem actual: Pedro Pires, Capítulo, Cartaz, Coreto, FrameFlow Studio, Smart Clinic Assistant e restantes. Build e `verify-build.mjs` (768 verificações) passaram; deploy de `4790bae` confirmado online. A lista abaixo (sete projectos) é anterior e está incompleta.
 - **Histórico (README/código antigo):** sete projectos com estudos de caso PT/EN: Pedro Pires, FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, PRISMA, Pauta e MyJobs. Pedro Pires é website profissional; os restantes são projectos pessoais/demonstrações. FrameFlow é descrito como protótipo local sem demo web pública. Não apresentar demonstrações fictícias como clientes reais, nem assistência de IA no desenvolvimento como integração de IA no produto.
 - Árvore limpa a 29/11 excepto ficheiros intencionalmente não versionados: este handoff e `.claude/launch.json` (configuração da pré-visualização local, porta 4400). Confirmar com `git status --short`.
@@ -43,7 +44,7 @@ Actualizado a 29/11/2026 (secções 1, 3, 4, 6 e 7). Este documento distingue **
 ## 5. Execução e validação (PowerShell)
 
 ```powershell
-Set-Location -LiteralPath 'E:\Projetos\portfolio'
+Set-Location -LiteralPath 'E:\Backup-Tiago\Projetos\portfolio'
 git status -sb
 npm ci
 npm run dev
@@ -68,7 +69,7 @@ Pendentes para uma próxima alteração: executar build/verificador adequados, t
 - `public/cv/`: PDFs públicos PT/EN com caminhos usados nas ligações. Não substituir por documentos antigos ou inventados.
 - `docs/pedro-captures/` existe localmente e é ignorada pelo Git; README descreve-a como capturas de trabalho não publicadas. Não publicar automaticamente ficheiros desta pasta; verificar conteúdo e autorização. `node_modules/`, `dist/`, `.astro/` também são ignorados.
 - Ao alterar a Homepage do site Pedro Pires, actualizar aqui: `pedro-pires/home*.webp`, `pedro-pires/mobile.webp` (e altura no Markdown PT/EN), `galeria/pedro-pires-home-*.webp` e `thumbnails/pedro-pires/home*.webp`.
-- `E:\Projetos\pedro-pires-portfolio` existe localmente e é projecto independente, com handoff próprio (actualizado a 29/11). Não o modificar durante tarefas do portfolio sem instrução. Os restantes projectos são independentes; caminhos locais não foram confirmados.
+- `E:\Backup-Tiago\Projetos\pedro-pires-portfolio` existe localmente e é projecto independente, com handoff próprio (actualizado a 29/11). Não o modificar durante tarefas do portfolio sem instrução. Os restantes projectos são independentes; caminhos locais não foram confirmados.
 - Não foram identificados backups específicos ou ficheiros externos necessários para compilar; disponibilidade/credenciais externas são desconhecidas. Não incluir segredos nem publicar recursos privados.
 
 ## 7. Continuidade
@@ -81,3 +82,16 @@ Pendentes para uma próxima alteração: executar build/verificador adequados, t
 Preservar nome, logótipo circular/favicons, tipografia, cores, design minimalista, navegação, rodapé, conteúdos e os projectos independentes. Restrições anteriores de não fazer commit/push/deploy aplicaram-se às tarefas correspondentes; obter autorização explícita para uma publicação nova. Nunca afirmar experiência comercial, resultados ou integrações de IA não comprovados.
 
 **Próxima acção mínima:** abrir este documento, verificar o estado Git e pedir ao utilizador a próxima tarefa específica; este handoff é documentação, não uma instrução de alteração do produto.
+
+## 8. Reposicionamento (30/11/2026)
+
+- **Posicionamento novo:** designer e marketer que desenha e implementa workflows com IA (Claude e Claude Code). A tecnologia passa a detalhe discreto. Demonstrações continuam assinaladas; não se inventam resultados, clientes nem números.
+- **Branch:** `update/reposicionamento`, criado a partir de `main` (`e3deebe`). Nada commitado nem publicado; o utilizador revê primeiro.
+- **Homepage PT/EN:** topo, meta, Perfil, secção nova «Como trabalho» / «How I work» (reutiliza `home-area-card` com a classe `home-method`), cabeçalho de projectos, «Áreas que se cruzam» (cartão 02 «Como acrescento valor», etiqueta «02 / CONTRIBUTO»). A grelha tem 4 cartões; o cartão «Todos os projetos» só aparece se a grelha ficar ímpar (regra já existente).
+- **Destaques e «Outros projetos»:** `highlightKeys` e `otherProjectSummaries` em `src/data/projects.ts`; componente `src/components/OtherProjects.astro`; estilos no fim de `src/styles/global.css`. O verificador lê `highlightKeys` do mesmo ficheiro.
+- **Estudos de caso dos 5 destaques:** `description` e `tags` (competências, não stack) novos; secção inicial «Em resumo» / «In short» (Problema, Workflow, Resultado). Campo novo `stack` em `src/content.config.ts`: quando existe, o cabeçalho mostra «Competências» / «Skills» em vez de «Tecnologias» e o rodapé mostra «Construído com Claude Code · …». Os outros 5 estudos não mudaram.
+- **Pedro Pires:** kind «Identidade e website · Publicado»; autoria corrigida em PT/EN e no README: Pedro Pires é autor das ilustrações; Tiago Santos criou de raiz a identidade visual e o website (conceito, design, galeria, implementação com Claude Code, publicação).
+- **Sobre PT/EN:** texto novo, mesma estrutura de três cartões.
+- **CV:** `scripts/cv/gerar-cv.mjs` com texto novo (retiradas as caixas «Técnicas» e «Interesses profissionais»; grafia AO90). Para caber numa página, no PT cortou-se «automáticas» (Cartaz) e «e promoções» (ForbabiesBrain). Gerado com Playwright instalado numa pasta temporária: `$env:PLAYWRIGHT_DE='<pasta>package.json'; node scripts/cv/gerar-cv.mjs public/cv` (Edge, canal `msedge`). PDFs PT/EN de 1 página.
+- **Não mudou:** identidade visual, cores, tipografia, logótipo, layout geral, página de contacto e secção «Próximo passo». O eyebrow «Experiência e interesses profissionais» da secção de áreas ficou como estava.
+- **Testes visuais:** preview local (`npm run preview`) verificado em desktop, 768 px e 375 px nas páginas inicial, projectos, sobre e estudo Pedro Pires (sem scroll horizontal). Outras larguras não foram testadas.

@@ -6,12 +6,9 @@ caseStudy: true
 translationKey: marketing-dashboard
 demoUrl: https://tiagoapsantos.github.io/marketing-dashboard/
 sourceUrl: https://github.com/tiagoapsantos/marketing-dashboard
-description: Painel com oito indicadores, filtros combinados, gráficos e CSV, construído sobre sete campanhas fictícias. Cálculos testáveis e dados locais, sem ligação a plataformas de publicidade.
-tags:
-  - JavaScript
-  - Análise de dados
-  - SVG
-  - Node.js
+description: "Painel de campanhas com 8 indicadores, filtros, gráficos e exportação CSV. Demonstração com dados fictícios."
+tags: ["Marketing", "Análise de dados", "Dashboard", "Claude Code"]
+stack: ["JavaScript", "SVG", "Node.js"]
 images:
   - src: /images/projects/prisma-dashboard.webp
     width: 1440
@@ -22,6 +19,14 @@ images:
     height: 2400
     alt: "PRISMA com filtro Pesquisa paga e Últimos 7 dias aplicados, indicadores recalculados e tabela de duas campanhas ordenada por nome."
 ---
+
+## Em resumo
+
+**Problema:** os relatórios de campanhas feitos à mão levam tempo e dificultam a comparação de resultados.
+
+**Workflow:** defini os 8 indicadores mais relevantes, os filtros e as visualizações; os cálculos foram validados com testes para garantir que os números estão certos.
+
+**Resultado:** painel com filtros combinados, gráficos e exportação CSV sobre 7 campanhas fictícias.
 
 ## Contexto e objetivos
 

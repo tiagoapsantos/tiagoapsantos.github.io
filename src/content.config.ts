@@ -9,6 +9,8 @@ const projects = defineCollection({
     title: z.string(),
     description: z.string(),
     tags: z.array(z.string()),
+    // Tecnologias usadas, mostradas numa linha discreta no fim do estudo de caso.
+    stack: z.array(z.string()).optional(),
     caseStudy: z.boolean().default(false),
     translationKey: z.string().optional(),
     demoUrl: z.string().url().startsWith('https://').optional(),

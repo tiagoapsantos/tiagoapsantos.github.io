@@ -6,12 +6,9 @@ caseStudy: true
 translationKey: marketing-dashboard
 demoUrl: https://tiagoapsantos.github.io/marketing-dashboard/
 sourceUrl: https://github.com/tiagoapsantos/marketing-dashboard
-description: A dashboard with eight metrics, combined filters, charts and CSV export built on seven fictional campaigns. Testable calculations and local data, with no advertising-platform connection.
-tags:
-  - JavaScript
-  - Data analysis
-  - SVG
-  - Node.js
+description: "A campaign dashboard with 8 metrics, filters, charts and CSV export. Demo with fictional data."
+tags: ["Marketing", "Data analysis", "Dashboard", "Claude Code"]
+stack: ["JavaScript", "SVG", "Node.js"]
 images:
   - src: /images/projects/prisma-dashboard.webp
     width: 1440
@@ -22,6 +19,14 @@ images:
     height: 2400
     alt: "PRISMA with Paid search and Last 7 days filters applied, recalculated metrics and two campaigns sorted by name."
 ---
+
+## In short
+
+**Problem:** manual campaign reports take time and make results hard to compare.
+
+**Workflow:** I defined the 8 most relevant metrics, the filters and the charts; the calculations were checked with tests to make sure the numbers are right.
+
+**Result:** a dashboard with combined filters, charts and CSV export across 7 fictional campaigns.
 
 ## Context and objectives
 

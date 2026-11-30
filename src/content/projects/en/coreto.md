@@ -5,8 +5,9 @@ title: Coreto
 translationKey: coreto
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/coreto-demo/
-description: A platform where Portuguese brass bands show their free dates and receive quote requests from festival committees, with a simple admin panel for band managers.
-tags: [Next.js, Payload CMS, TypeScript, SQLite, GDPR]
+description: "A platform where Portuguese brass bands show their free dates and get quote requests from festival committees."
+tags: ["Product", "User experience", "GDPR", "Claude Code"]
+stack: ["Next.js", "Payload CMS", "TypeScript", "SQLite"]
 images:
   - src: /images/projects/coreto-site.webp
     width: 1600
@@ -17,6 +18,14 @@ images:
     height: 1054
     alt: Admin panel home for a band manager, with unanswered quote requests, upcoming booked dates and shortcuts.
 ---
+
+## In short
+
+**Problem:** festival committees find bands through personal contacts, and bands have nowhere to show their free dates.
+
+**Workflow:** I mapped both audiences and their needs, and designed the quote-request journey and a simple panel for non-technical users, with GDPR built in from the start.
+
+**Result:** a working platform with available dates, quote requests and self-management for bands.
 
 ## Context and goal
 

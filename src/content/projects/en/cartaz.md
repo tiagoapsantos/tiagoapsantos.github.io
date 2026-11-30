@@ -5,8 +5,9 @@ title: Cartaz
 translationKey: cartaz
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/cartaz-app/
-description: A browser tool that turns a single form into an event's A4 poster, social media post and story, Facebook cover and caption text, accessible and in Portuguese.
-tags: [TypeScript, Vite, SVG, Design, Accessibility]
+description: "A tool that generates an event’s poster, social posts, story and copy from a single form, with automatic contrast and legibility rules."
+tags: ["Design", "Accessibility", "Asset automation", "Claude Code"]
+stack: ["TypeScript", "Vite", "SVG"]
 images:
   - src: /images/projects/cartaz-ferramenta.webp
     width: 1600
@@ -17,6 +18,14 @@ images:
     height: 1160
     alt: The same materials in the three styles (Classic, Festive and Modern) and the five formats, from A4 poster to Facebook cover.
 ---
+
+## In short
+
+**Problem:** associations and festival committees need a poster, posts, stories and copy for every event, and redo the work for each format.
+
+**Workflow:** I designed a "one form, every format" process: the information goes in once, and the assets come out following layout, contrast and plain-language rules.
+
+**Result:** an A4 poster, posts, a story, a Facebook cover and event copy, all generated from a single form.
 
 ## Context and goal
 

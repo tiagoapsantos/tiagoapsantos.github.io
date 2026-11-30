@@ -1,13 +1,14 @@
 ---
 locale: en
-kind: Professional website · Published
+kind: Identity and website · Published
 title: Pedro Pires — Illustration and Design
 caseStudy: true
 translationKey: pedro-pires
 demoUrl: https://tiagoapsantos.github.io/pedro-pires-portfolio/
 sourceUrl: https://github.com/tiagoapsantos/pedro-pires-portfolio
-description: "Bilingual website for illustrator Pedro Pires: 81 illustrations, category filters and a Dark Graphic Novel identity. Development and deployment assisted by AI tools; illustrations by Pedro Pires."
-tags: [Astro, TypeScript, CSS, WebP, GitHub Pages]
+description: "Visual identity and bilingual website created from scratch for illustrator Pedro Pires: 81 works and a gallery by category. Built with Claude Code."
+tags: ["Visual identity", "Web design", "Gallery", "Bilingual", "Claude Code"]
+stack: ["Astro", "TypeScript", "CSS", "WebP", "GitHub Pages"]
 images:
   - src: /images/projects/pedro-pires/home.webp
     width: 1425
@@ -23,13 +24,21 @@ images:
     alt: "Published mobile Homepage with bilingual navigation, a banner of five illustrated strips, selected works and contact."
 ---
 
+## In short
+
+**Problem:** an illustrator with 81 works and no organised showcase to present them to clients and publishers.
+
+**Workflow:** I created the visual identity ("Dark Graphic Novel"), the site structure and the categories from scratch. I built it with Claude Code and reviewed every page and image.
+
+**Result:** a published bilingual website with a gallery by category, enlarged viewing and optimised images.
+
 ## Context and objective
 
-I developed a professional website to present illustrator **Pedro Pires’s** work. To put the images first, the solution combines a filterable gallery and enlarged viewing with simple navigation and Portuguese and English versions.
+I created the visual identity and the professional website to present illustrator **Pedro Pires’s** work. To put the images first, the solution combines a filterable gallery and enlarged viewing with simple navigation and Portuguese and English versions.
 
 ## Authorship and responsibilities
 
-**Pedro Pires is the author of the illustrations.** My work covered website development, interface implementation, gallery organisation, resource optimisation and deployment, with assistance from AI tools. The illustrations are not my work.
+**Pedro Pires is the author of the illustrations.** I created the visual identity and the website from scratch: concept, design, gallery structure, implementation with Claude Code and deployment. The illustrations are not my work.
 
 ## Interface and visitor journey
 

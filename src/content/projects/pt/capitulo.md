@@ -6,8 +6,9 @@ translationKey: capitulo
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/capitulo-demo/
 sourceUrl: https://github.com/tiagoapsantos/capitulo-cms
-description: Plataforma de sites para confrarias gastronómicas e a sua federação, com um painel de gestão (CMS) multi-cliente pensado para quem não é técnico.
-tags: [Next.js, Payload CMS, TypeScript, SQLite, Multi-tenant]
+description: "Plataforma para confrarias gastronómicas e a sua federação, com painel de gestão pensado para utilizadores não técnicos."
+tags: ["Produto", "CMS", "Utilizadores não técnicos", "Claude Code"]
+stack: ["Next.js", "Payload CMS", "TypeScript", "SQLite"]
 video:
   src: /videos/capitulo-painel.webm
   poster: /images/projects/galeria/capitulo-cms-1100.webp
@@ -24,6 +25,14 @@ images:
     height: 1160
     alt: Início do painel de gestão com saudação, atalhos para as tarefas mais comuns e lista de alterações recentes.
 ---
+
+## Em resumo
+
+**Problema:** as confrarias precisam de site e de publicar capítulos, eventos e notícias, mas quem gere não é técnico, e a federação precisa de reunir tudo num só lugar.
+
+**Workflow:** mapeei os perfis (confraria, federação, visitante), defini o que cada um pode editar e desenhei um painel simples. Implementado com Claude Code, com regras de acesso testadas.
+
+**Resultado:** plataforma para várias confrarias, com pesquisa, calendário e painel de gestão.
 
 ## Contexto e objetivo
 

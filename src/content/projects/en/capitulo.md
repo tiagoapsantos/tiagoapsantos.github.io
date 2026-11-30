@@ -6,8 +6,9 @@ translationKey: capitulo
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/capitulo-demo/
 sourceUrl: https://github.com/tiagoapsantos/capitulo-cms
-description: Website platform for gastronomic brotherhoods and their federation, with a multi-tenant content management panel (CMS) designed for non-technical users.
-tags: [Next.js, Payload CMS, TypeScript, SQLite, Multi-tenant]
+description: "A platform for gastronomic brotherhoods and their federation, with a management panel designed for non-technical users."
+tags: ["Product", "CMS", "Non-technical users", "Claude Code"]
+stack: ["Next.js", "Payload CMS", "TypeScript", "SQLite"]
 video:
   src: /videos/capitulo-painel.webm
   poster: /images/projects/galeria/capitulo-cms-1100.webp
@@ -24,6 +25,14 @@ images:
     height: 1160
     alt: Admin panel home with a greeting, shortcuts to the most common tasks and a list of recent changes.
 ---
+
+## In short
+
+**Problem:** brotherhoods need a website and a way to publish chapters, events and news, but the people running them aren’t technical, and the federation needs everything in one place.
+
+**Workflow:** I mapped the user profiles (brotherhood, federation, visitor), defined what each one can edit and designed a simple panel. Built with Claude Code, with tested access rules.
+
+**Result:** a platform for multiple brotherhoods, with search, a calendar and a management panel.
 
 ## Context and goal
 

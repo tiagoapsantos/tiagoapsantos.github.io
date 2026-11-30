@@ -31,7 +31,7 @@ O Portfolio combina o website profissional de Pedro Pires com seis aplicações 
 
 ## Projectos actuais
 
-O Portfolio apresenta sete projectos PT/EN: Pedro Pires, FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, PRISMA, Pauta e MyJobs. Pedro Pires é um website profissional para um ilustrador; os restantes são aplicações pessoais. FrameFlow Studio é um protótipo local sem demonstração web pública; as capturas mostram uma composição demonstrativa incluída no projecto. As ilustrações são de Pedro Pires; o desenvolvimento do website é de Tiago Santos, com assistência de ferramentas de IA.
+O Portfolio apresenta sete projectos PT/EN: Pedro Pires, FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, PRISMA, Pauta e MyJobs. Pedro Pires é um website profissional para um ilustrador; os restantes são aplicações pessoais. FrameFlow Studio é um protótipo local sem demonstração web pública; as capturas mostram uma composição demonstrativa incluída no projecto. As ilustrações são de Pedro Pires; a identidade visual e o website foram criados de raiz por Tiago Santos (conceito, design, organização da galeria, implementação com Claude Code e publicação).
 
 As capturas de Pedro Pires foram recolhidas do website público em 28/10/2026: Homepage e Galeria a 1440 × 1100 e Homepage mobile a 390 × 1000 (a área capturada exclui as barras do browser). As versões públicas WebP estão em public/images/projects/pedro-pires/. São capturas reais, sem recorte nem imagens geradas. Os PNG de trabalho ficam em docs/pedro-captures/ e não entram no build. O sitemap é gerado em /sitemap.xml.
 

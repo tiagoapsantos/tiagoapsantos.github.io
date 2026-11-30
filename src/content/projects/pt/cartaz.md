@@ -5,8 +5,9 @@ title: Cartaz
 translationKey: cartaz
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/cartaz-app/
-description: Ferramenta no navegador que, a partir de um único formulário, gera o cartaz A4, as publicações e o story para as redes sociais, a capa do Facebook e o texto de um evento, acessíveis e em português.
-tags: [TypeScript, Vite, SVG, Design, Acessibilidade]
+description: "Ferramenta que gera cartaz, publicações, story e texto de um evento a partir de um único formulário, com regras automáticas de contraste e legibilidade."
+tags: ["Design", "Acessibilidade", "Automação de peças", "Claude Code"]
+stack: ["TypeScript", "Vite", "SVG"]
 images:
   - src: /images/projects/cartaz-ferramenta.webp
     width: 1600
@@ -17,6 +18,14 @@ images:
     height: 1160
     alt: Os mesmos materiais nos três estilos (Clássico, Festivo e Moderno) e nos cinco formatos, de cartaz A4 a capa do Facebook.
 ---
+
+## Em resumo
+
+**Problema:** associações e comissões de festas precisam de cartaz, posts, stories e texto para cada evento, e repetem o trabalho em cada formato.
+
+**Workflow:** desenhei um processo de "um formulário, todos os formatos": a informação entra uma vez e as peças saem com regras de layout, contraste e linguagem acessível.
+
+**Resultado:** cartaz A4, publicações, story, capa de Facebook e texto do evento gerados a partir de um só formulário.
 
 ## Contexto e objetivo
 

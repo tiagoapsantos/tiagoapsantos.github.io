@@ -7,6 +7,8 @@ let checks = 0;
 // Expected counts come from the content collection (same rules as src/data/projects.ts),
 // so adding a project does not require editing hard-coded numbers here.
 const staticRoutes = ['', 'about/', 'contact/', 'projects/'];
+// Highlighted projects (grid) come from src/data/projects.ts; the rest go to the "Other projects" list.
+const highlightKeys = JSON.parse(readFileSync(join('src', 'data', 'projects.ts'), 'utf8').match(/highlightKeys = (\[[^\]]*\])/)[1].replace(/'/g, '"'));
 const projects = {};
 for (const locale of ['pt', 'en']) {
   const dir = join('src', 'content', 'projects', locale);
@@ -29,8 +31,14 @@ for (const [locale, prefix] of [['pt', ''], ['en', 'en/']]) {
   const entries = projects[locale];
   const home = read(prefix + 'index.html');
   const list = read(prefix + 'projects/index.html');
-  assert.equal((list.match(/class="project-card project-card-rich/g) || []).length, entries.length); checks++;
-  assert.equal((home.match(/class="home-project-card"/g) || []).length, entries.filter(entry => entry.slug !== 'pedro-pires').length); checks++;
+  const highlights = entries.filter(entry => highlightKeys.includes(entry.key));
+  assert.equal(highlights.length, highlightKeys.length, 'every highlight must exist in ' + locale); checks++;
+  assert.equal((list.match(/class="project-card project-card-rich/g) || []).length, highlights.length); checks++;
+  assert.equal((home.match(/class="home-project-card"/g) || []).length, highlights.filter(entry => entry.slug !== 'pedro-pires').length); checks++;
+  for (const html of [home, list]) {
+    assert.equal((html.match(/class="other-project"/g) || []).length, entries.length - highlights.length, 'other projects list in ' + locale); checks++;
+  }
+  assert.ok(!home.includes('home-project-more'), 'filler card must not appear with an even grid'); checks++;
   assert.ok(home.indexOf('featured-artist') < home.indexOf('class="home-project-card"')); checks++;
   for (const entry of entries.filter(entry => entry.caseStudy)) {
     assert.ok(existsSync(join('dist', prefix + 'projects', entry.slug, 'index.html')), 'missing case study ' + prefix + entry.slug); checks++;

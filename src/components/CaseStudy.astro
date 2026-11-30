@@ -22,6 +22,10 @@ const narrowVariant = (src: string) => {
 const imageSizes = '(max-width: 600px) calc(100vw - 36px), (max-width: 900px) calc(100vw - 80px), 860px';
 const projectsHref = `${base}${english ? 'en/' : ''}projects/`;
 const sections = headings.filter((heading) => heading.depth === 2);
+// Imagem de partilha própria (scripts/gerar-og.mjs), igual em PT e EN; sem ela, fica a imagem geral do site.
+const ogKey = project.data.translationKey ?? project.id.split('/').at(-1) ?? '';
+const ogImage = existsSync(path.join(process.cwd(), 'public', 'images', 'og', `${ogKey}.jpg`)) ? `images/og/${ogKey}.jpg` : undefined;
+const ogName = title.split(' — ')[0];
 const captureIntro = artistWebsite
   ? (english ? 'Real captures of the published website in Portuguese. Illustrations by Pedro Pires. Open each image at full size.' : 'Capturas reais do website publicado em português. Ilustrações de Pedro Pires. Abra cada imagem no tamanho original.')
   : project.data.translationKey === 'frameflow-studio'
@@ -32,7 +36,7 @@ const captureIntro = artistWebsite
   ? (english ? 'Real captures of the public demonstration in Portuguese, using fictional identities and preset messages. Open each image to inspect it at full size.' : 'Capturas reais da demonstração pública em português, com identidades fictícias e mensagens predefinidas. Abra cada imagem para a consultar no tamanho original.')
   : (english ? 'Real captures of the public demonstration in Portuguese, using demonstration data. Open each image to inspect it at full size.' : 'Capturas reais da demonstração pública em português, com dados de demonstração. Abra cada imagem para a consultar no tamanho original.');
 ---
-<BaseLayout locale={locale} active="projects" alternateHref={alternateHref} title={`${title} · ${english ? 'Case study' : 'Estudo de caso'}`} description={description}>
+<BaseLayout locale={locale} active="projects" alternateHref={alternateHref} title={`${title} · ${english ? 'Case study' : 'Estudo de caso'}`} description={description} socialImage={ogImage} socialImageAlt={ogImage ? `${ogName} · ${english ? 'case study by Tiago Santos' : 'estudo de caso de Tiago Santos'}` : undefined}>
   <article class:list={['case-study', artistWebsite && 'case-study-pedro']}>
     <header class="container case-study-header">
       <a class="text-link case-study-back" href={projectsHref}><span aria-hidden="true">←</span> {english ? 'All projects' : 'Todos os projetos'}</a>

@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-interface Props { title: string; description: string; locale: 'pt' | 'en'; active?: string; alternateHref?: string; noindex?: boolean; }
-const { title, description: descricaoCompleta, locale, active, alternateHref, noindex = false } = Astro.props;
+interface Props { title: string; description: string; locale: 'pt' | 'en'; active?: string; alternateHref?: string; noindex?: boolean; socialImage?: string; socialImageAlt?: string; }
+const { title, description: descricaoCompleta, locale, active, alternateHref, noindex = false, socialImage: socialImagePath = 'images/brand/social-card.png', socialImageAlt = 'Tiago Santos · Portfolio' } = Astro.props;
 // O Google mostra cerca de 155 carateres: usa as frases que cabem ou corta numa palavra.
 const resumir = (texto: string, max = 155) => {
   if (texto.length <= max) return texto;
@@ -26,7 +26,7 @@ const translatedPath = alternateHref ?? (locale === 'en' ? base + routePath.repl
 // Páginas sem endereço próprio (404) não têm canónico nem hreflang.
 const translatedUrl = !noindex && Astro.site ? new URL(translatedPath, Astro.site) : undefined;
 const canonical = !noindex && Astro.site ? new URL(`${base}${routePath}`, Astro.site) : undefined;
-const socialImage = Astro.site ? new URL(`${base}images/brand/social-card.png`, Astro.site) : undefined;
+const socialImage = Astro.site ? new URL(`${base}${socialImagePath.replace(/^\/+/, '')}`, Astro.site) : undefined;
 const socialTitle = `${title} · Tiago Santos`;
 ---
 <!doctype html>
@@ -40,11 +40,11 @@ const socialTitle = `${title} · Tiago Santos`;
     <meta property="og:description" content={description} />
     <meta property="og:locale" content={locale === 'pt' ? 'pt_PT' : 'en_GB'} />
     {canonical && <meta property="og:url" content={canonical} />}
-    {socialImage && <><meta property="og:image" content={socialImage} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Tiago Santos · Portfolio" /></>}
+    {socialImage && <><meta property="og:image" content={socialImage} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content={socialImageAlt} /></>}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={socialTitle} />
     <meta name="twitter:description" content={description} />
-    {socialImage && <meta name="twitter:image" content={socialImage} />}
+    {socialImage && <><meta name="twitter:image" content={socialImage} /><meta name="twitter:image:alt" content={socialImageAlt} /></>}
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#171c1a" />
     {canonical && <link rel="canonical" href={canonical} />}

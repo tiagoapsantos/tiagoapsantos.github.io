@@ -42,6 +42,14 @@ for (const [locale, prefix] of [['pt', ''], ['en', 'en/']]) {
   assert.ok(home.indexOf('featured-artist') < home.indexOf('class="home-project-card"')); checks++;
   for (const entry of entries.filter(entry => entry.caseStudy)) {
     assert.ok(existsSync(join('dist', prefix + 'projects', entry.slug, 'index.html')), 'missing case study ' + prefix + entry.slug); checks++;
+    // Each case study shares its own 1200×630 image (scripts/gerar-og.mjs); other pages keep the site card.
+    const study = read(prefix + 'projects/' + entry.slug + '/index.html');
+    const og = study.match(/<meta property="og:image" content="([^"]+)"/)?.[1] ?? '';
+    assert.ok(og.endsWith('/images/og/' + entry.key + '.jpg'), prefix + entry.slug + ': og:image is ' + og); checks++;
+    assert.ok(existsSync(join('dist', 'images', 'og', entry.key + '.jpg')) && study.includes('name="twitter:image" content="' + og + '"'), prefix + entry.slug + ': share image missing'); checks++;
+  }
+  for (const route of staticRoutes) {
+    assert.ok(read(prefix + route + 'index.html').includes('/images/brand/social-card.png"'), prefix + route + ': site share image expected'); checks++;
   }
   const page = read(prefix + 'projects/pedro-pires/index.html');
   assert.ok(page.includes('81') && page.includes('Pedro Pires') && page.includes('hreflang="en"') && page.includes('hreflang="pt-PT"')); checks++;

@@ -5,7 +5,7 @@ title: Smart Clinic Assistant
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/smart-clinic-assistant/
 sourceUrl: https://github.com/tiagoapsantos/smart-clinic-assistant
-description: A public fictional request-management demo with preset identities and messages, search, filters, details and statuses. Only simulation options persist in the browser; no freely entered contacts, backend or authentication.
+description: "A request-management demo for a fictional clinic: search, filters, details and statuses. It uses preset identities and messages, with no backend or real data."
 tags:
   - Astro
   - TypeScript

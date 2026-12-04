@@ -6,7 +6,7 @@ caseStudy: true
 translationKey: content-assistant
 demoUrl: https://tiagoapsantos.github.io/content-assistant/
 sourceUrl: https://github.com/tiagoapsantos/content-assistant
-description: Ferramenta editorial local com briefing, modelos determinísticos, editor, biblioteca e planeamento. Persistência no navegador e backups validados, sem IA generativa ou publicação automática.
+description: "Ferramenta de planeamento editorial, do briefing ao calendário: modelos de texto, editor, biblioteca e plano. Funciona no navegador, sem IA generativa nem publicação automática."
 tags:
   - JavaScript
   - Modelos determinísticos

@@ -1,11 +1,11 @@
 ---
 locale: pt
-kind: Demonstração técnica · Projeto pessoal
+kind: Protótipo local · Projeto pessoal
 title: FrameFlow Studio
 translationKey: frameflow-studio
 caseStudy: true
 sourceUrl: https://github.com/tiagoapsantos/frameflow-studio
-description: Aplicação de demonstração técnica para criação de animações 2D a partir de imagens estáticas, com editor visual, keyframes, timeline e exportação automática de vídeo.
+description: "Ferramenta para animar imagens estáticas e exportar vídeo, com editor visual, keyframes e timeline. Protótipo local, concebido por mim e implementado com Claude Code."
 tags: [React, TypeScript, Remotion, Konva, IndexedDB]
 images:
   - src: /images/projects/frameflow-editor.webp

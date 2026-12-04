@@ -15,9 +15,9 @@ const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const CV = {
   PT: {
     lang: 'pt-PT',
-    subtitulo: 'Design · Marketing digital · Workflows com IA',
+    subtitulo: 'Workflows com IA · Marketing digital · Design',
     contacto: 'CONTACTO',
-    perfil: ['PERFIL', 'Cerca de 9 anos em marketing digital, conteúdos e design gráfico, incluindo a gestão e o reposicionamento de uma clínica. Desenho e implemento workflows com Claude e Claude Code para produzir conteúdo, peças e ferramentas à medida, com critérios de qualidade e revisão definidos por mim.'],
+    perfil: ['PERFIL', 'Vários anos de experiência em marketing digital, conteúdos e design gráfico, incluindo a gestão e o reposicionamento de uma clínica. Crio workflows com Claude e Claude Code que agilizam a produção de conteúdo, peças e ferramentas à medida, com critérios de qualidade e revisão definidos por mim.'],
     competencias: ['COMPETÊNCIAS', ['Marketing digital e redes sociais', 'Campanhas pagas no Facebook', 'Identidade visual e design gráfico', 'Comunicação de marca', 'Criação e promoção de eventos', 'Gestão de websites e e-commerce', 'Gestão de operações e atendimento', 'Tradução EN-PT']],
     workflows: ['WORKFLOWS COM IA', 'Claude e Claude Code: desenho de processos, produção de conteúdo e peças, ferramentas à medida, revisão e validação dos resultados.'],
     ferramentas: ['FERRAMENTAS', 'Claude, Claude Code, Adobe, Figma, Canva'],
@@ -55,9 +55,9 @@ const CV = {
   },
   EN: {
     lang: 'en',
-    subtitulo: 'Design · Digital marketing · AI workflows',
+    subtitulo: 'AI workflows · Digital marketing · Design',
     contacto: 'CONTACT',
-    perfil: ['PROFILE', 'About 9 years in digital marketing, content and graphic design, including managing and repositioning a clinic. I design and implement workflows with Claude and Claude Code to produce content, assets and custom tools, with quality and review criteria I set myself.'],
+    perfil: ['PROFILE', 'Years of experience in digital marketing, content and graphic design, including managing and repositioning a clinic. I build workflows with Claude and Claude Code that speed up the production of content, assets and custom tools, with quality and review criteria I set myself.'],
     competencias: ['SKILLS', ['Digital marketing and social media', 'Paid Facebook campaigns', 'Visual identity and graphic design', 'Brand communication', 'Event creation and promotion', 'Website and e-commerce management', 'Operations and customer service', 'EN-PT translation']],
     workflows: ['AI WORKFLOWS', 'Claude and Claude Code: process design, content and asset production, custom tools, reviewing and validating results.'],
     ferramentas: ['TOOLS', 'Claude, Claude Code, Adobe, Figma, Canva'],

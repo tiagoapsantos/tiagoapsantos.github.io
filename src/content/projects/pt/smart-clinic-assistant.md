@@ -5,7 +5,7 @@ title: Smart Clinic Assistant
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/smart-clinic-assistant/
 sourceUrl: https://github.com/tiagoapsantos/smart-clinic-assistant
-description: Demonstração pública e fictícia de gestão de pedidos, com identidades e mensagens predefinidas, pesquisa, filtros, detalhes e estados. Guarda apenas opções de simulação no navegador; sem contactos livres, backend ou autenticação.
+description: "Demonstração de gestão de pedidos para uma clínica fictícia: pesquisa, filtros, detalhes e estados. Usa identidades e mensagens predefinidas, sem backend nem dados reais."
 tags:
   - Astro
   - TypeScript

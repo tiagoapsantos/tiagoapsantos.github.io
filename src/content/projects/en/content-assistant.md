@@ -6,7 +6,7 @@ caseStudy: true
 translationKey: content-assistant
 demoUrl: https://tiagoapsantos.github.io/content-assistant/
 sourceUrl: https://github.com/tiagoapsantos/content-assistant
-description: A local editorial tool with briefs, deterministic templates, an editor, library and planning. Browser persistence and validated backups, without generative AI or automatic publishing.
+description: "An editorial planning tool, from brief to calendar: text templates, an editor, a library and a plan. It runs in the browser, with no generative AI or automatic publishing."
 tags:
   - JavaScript
   - Deterministic templates

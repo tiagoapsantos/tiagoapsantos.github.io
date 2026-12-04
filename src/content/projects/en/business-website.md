@@ -6,7 +6,7 @@ caseStudy: true
 translationKey: business-website
 demoUrl: https://tiagoapsantos.github.io/business-website/
 sourceUrl: https://github.com/tiagoapsantos/business-website
-description: A four-page website for a fictional workshop, with validated contact fields and a downloadable TXT request. A web development demonstration with no backend or message delivery.
+description: "A four-page website for a fictional studio, with a clear visitor journey and a validated form. A demo that sends no messages."
 tags:
   - HTML
   - CSS

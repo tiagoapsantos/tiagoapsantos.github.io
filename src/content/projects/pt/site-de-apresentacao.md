@@ -6,7 +6,7 @@ caseStudy: true
 translationKey: business-website
 demoUrl: https://tiagoapsantos.github.io/business-website/
 sourceUrl: https://github.com/tiagoapsantos/business-website
-description: Website de um atelier fictício, com quatro páginas, formulário validado e pedido descarregável em TXT. Uma demonstração de desenvolvimento Web sem backend ou envio de mensagens.
+description: "Site de 4 páginas para um atelier fictício, com um percurso de visita claro e formulário validado. Demonstração sem envio de mensagens."
 tags:
   - HTML
   - CSS

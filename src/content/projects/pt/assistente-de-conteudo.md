@@ -1,6 +1,6 @@
 ---
 locale: pt
-kind: Projeto pessoal · Demonstração funcional
+kind: Projeto próprio · Demonstração funcional
 title: Pauta — Assistente de conteúdo
 caseStudy: true
 translationKey: content-assistant

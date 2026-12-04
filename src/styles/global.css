@@ -575,3 +575,6 @@ div > .text-link, .section-link .text-link, .case-study-header > .text-link, .ca
 .home-method .home-area-card p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
 /* Linha discreta com a stack técnica no fim dos estudos de caso */
 .case-study-footer .case-study-stack { margin: 0 0 8px; color: var(--muted); font-family: var(--mono); font-size: 12px; }
+/* O que posso fazer: ligações para os projetos que servem de prova */
+.home-service-links { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 14px; }
+.home-service-links a { display: inline-flex; align-items: center; min-height: 44px; }

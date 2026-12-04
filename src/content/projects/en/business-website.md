@@ -1,6 +1,6 @@
 ---
 locale: en
-kind: Personal project · Functional demonstration
+kind: Own project · Functional demonstration
 title: Forma & Grão — Business Website
 caseStudy: true
 translationKey: business-website

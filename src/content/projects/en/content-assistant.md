@@ -1,6 +1,6 @@
 ---
 locale: en
-kind: Personal project · Functional demonstration
+kind: Own project · Functional demonstration
 title: Pauta — Content Assistant
 caseStudy: true
 translationKey: content-assistant

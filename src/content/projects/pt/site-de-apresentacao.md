@@ -1,6 +1,6 @@
 ---
 locale: pt
-kind: Projeto pessoal · Demonstração funcional
+kind: Projeto próprio · Demonstração funcional
 title: Forma & Grão — Website de apresentação
 caseStudy: true
 translationKey: business-website

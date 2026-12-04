@@ -1,7 +1,8 @@
 // Gera os CV (PT e EN) em PDF A4 a partir de um modelo HTML (o mesmo desenho dos CV anteriores).
 // Uso: node scripts/cv/gerar-cv.mjs public/cv   (escreve Tiago_Santos_CV_PT.pdf e Tiago_Santos_CV_EN.pdf)
+// Também gera, em docs/cv/, as versões por área (design, marketing, web) e as versões ATS numa só coluna.
 import { createRequire } from 'node:module'
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import path from 'node:path'
 // Precisa do Playwright e do Microsoft Edge: npm i -D @playwright/test (ou ajustar o caminho abaixo)
 const require = createRequire(process.env.PLAYWRIGHT_DE || import.meta.url)
@@ -20,7 +21,7 @@ const CV = {
     perfil: ['PERFIL', 'Vários anos de experiência em marketing digital, conteúdos e design gráfico, incluindo a gestão e o reposicionamento de uma clínica. Crio workflows com Claude e Claude Code que agilizam a produção de conteúdo, peças e ferramentas à medida, com critérios de qualidade e revisão definidos por mim.'],
     competencias: ['COMPETÊNCIAS', ['Marketing digital e redes sociais', 'Campanhas pagas no Facebook', 'Identidade visual e design gráfico', 'Comunicação de marca', 'Criação e promoção de eventos', 'Gestão de websites e e-commerce', 'Gestão de operações e atendimento', 'Tradução EN-PT']],
     workflows: ['WORKFLOWS COM IA', 'Claude e Claude Code: desenho de processos, produção de conteúdo e peças, ferramentas à medida, revisão e validação dos resultados.'],
-    ferramentas: ['FERRAMENTAS', 'Claude, Claude Code, Adobe, Figma, Canva'],
+    ferramentas: ['FERRAMENTAS', 'Claude, Claude Code, Adobe Photoshop, Figma, Canva'],
     idiomas: ['IDIOMAS', ['Português (nativo)', 'Inglês (avançado)', 'Espanhol (intermédio)', 'Francês (básico)']],
     projetos: [
       'PROJETOS EM DESTAQUE',
@@ -60,7 +61,7 @@ const CV = {
     perfil: ['PROFILE', 'Years of experience in digital marketing, content and graphic design, including managing and repositioning a clinic. I build workflows with Claude and Claude Code that speed up the production of content, assets and custom tools, with quality and review criteria I set myself.'],
     competencias: ['SKILLS', ['Digital marketing and social media', 'Paid Facebook campaigns', 'Visual identity and graphic design', 'Brand communication', 'Event creation and promotion', 'Website and e-commerce management', 'Operations and customer service', 'EN-PT translation']],
     workflows: ['AI WORKFLOWS', 'Claude and Claude Code: process design, content and asset production, custom tools, reviewing and validating results.'],
-    ferramentas: ['TOOLS', 'Claude, Claude Code, Adobe, Figma, Canva'],
+    ferramentas: ['TOOLS', 'Claude, Claude Code, Adobe Photoshop, Figma, Canva'],
     idiomas: ['LANGUAGES', ['Portuguese (native)', 'English (advanced)', 'Spanish (intermediate)', 'French (basic)']],
     projetos: [
       'SELECTED PROJECTS',
@@ -140,6 +141,53 @@ ${c.projetos[1].map(([t, d]) => `<div class="item"><h3${t.startsWith('Pedro') ? 
 <section class="form"><h2>${c.formacao[0]}</h2>${c.formacao[1].map(([t, d]) => `<div class="item"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</section>
 </main></div></div></body></html>`
 
+// Projetos extra para as versões por área (o CV geral usa os três de CV.<língua>.projetos).
+const EXTRA = {
+  PT: {
+    frameflow: ['FrameFlow Studio', 'Ferramenta para animar imagens estáticas e exportar vídeo, com editor visual, keyframes e timeline. Protótipo local, implementado com Claude Code.'],
+    prisma: ['PRISMA — Painel de marketing', 'Painel de campanhas com 8 indicadores, filtros, gráficos e exportação CSV. Demonstração com dados fictícios.'],
+    coreto: ['Coreto', 'Plataforma onde bandas filarmónicas mostram datas livres e recebem pedidos de orçamento das comissões de festas.'],
+    metodo: ['Reposicionamento do portfolio com IA', 'Site e CV reposicionados com Claude Code, do briefing à publicação, com revisão em cada etapa e validação automática.'],
+  },
+  EN: {
+    frameflow: ['FrameFlow Studio', 'A tool that animates still images and exports video, with a visual editor, keyframes and a timeline. Local prototype, built with Claude Code.'],
+    prisma: ['PRISMA — Marketing Dashboard', 'A campaign dashboard with 8 metrics, filters, charts and CSV export. Demo with fictional data.'],
+    coreto: ['Coreto', 'A platform where Portuguese brass bands show their free dates and get quote requests from festival committees.'],
+    metodo: ['Repositioning this portfolio with AI', 'Website and CV repositioned with Claude Code, from brief to launch, with review at every step and automatic checks.'],
+  },
+}
+// Cada versão muda o subtítulo, a ordem das competências (índices do CV geral) e os projetos em destaque.
+const VARIANTES = {
+  design: { sub: { PT: 'Workflows com IA · Design · Multimédia', EN: 'AI workflows · Design · Multimedia' }, ordem: [2, 3, 0, 4, 1, 5, 6, 7], projetos: ['pedro', 'cartaz', 'frameflow'] },
+  marketing: { sub: { PT: 'Workflows com IA · Marketing digital · Conteúdos', EN: 'AI workflows · Digital marketing · Content' }, ordem: [0, 1, 3, 4, 2, 5, 6, 7], projetos: ['prisma', 'cartaz', 'metodo'] },
+  web: { sub: { PT: 'Workflows com IA · Websites · Design', EN: 'AI workflows · Websites · Design' }, ordem: [5, 2, 0, 3, 1, 4, 6, 7], projetos: ['pedro', 'capitulo', 'coreto'] },
+}
+const variante = (c, lingua, v) => {
+  const base = { pedro: c.projetos[1][0], capitulo: c.projetos[1][1], cartaz: c.projetos[1][2], ...EXTRA[lingua] }
+  return { ...c, subtitulo: v.sub[lingua], competencias: [c.competencias[0], v.ordem.map((i) => c.competencias[1][i])], projetos: [c.projetos[0], v.projetos.map((k) => base[k])] }
+}
+
+// Versão ATS: uma coluna, sem fotografia nem tabelas, títulos simples e texto selecionável.
+const ats = (c) => `<!doctype html><html lang="${c.lang}"><head><meta charset="utf-8"><title>Tiago Santos — CV</title>
+<style>
+@page { size: A4; margin: 14mm 16mm; }
+body { margin: 0; font-family: Arial, 'Liberation Sans', sans-serif; color: #111; font-size: 10pt; line-height: 1.38; }
+h1 { margin: 0; font-size: 20pt; } .sub { margin: 1mm 0 2mm; font-size: 11pt; }
+h2 { margin: 4mm 0 1.4mm; font-size: 11pt; text-transform: uppercase; border-bottom: 1px solid #999; padding-bottom: .6mm; }
+h3 { margin: 2mm 0 .5mm; font-size: 10pt; } p { margin: 0; } ul { margin: .5mm 0 0; padding-left: 5mm; } a { color: #111; }
+</style></head><body>
+<h1>Tiago Santos</h1><p class="sub">${esc(c.subtitulo)}</p>
+<p>+351 913 308 219 · tapssantos@gmail.com · Porto, Portugal · https://tiagoapsantos.github.io/ · https://www.linkedin.com/in/tiago-ap-santos/</p>
+<h2>${c.perfil[0]}</h2><p>${esc(c.perfil[1])}</p>
+<h2>${c.experiencia[0]}</h2>${c.experiencia[1].map(([t, d]) => `<h3>${esc(t)}</h3>${Array.isArray(d) ? `<ul>${d.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(d)}</p>`}`).join('')}
+<h2>${c.projetos[0]}</h2>${c.projetos[1].map(([t, d]) => `<h3>${esc(t)}</h3><p>${esc(d)}</p>`).join('')}
+<h2>${c.competencias[0]}</h2><p>${c.competencias[1].map(esc).join(' · ')}</p>
+<h2>${c.workflows[0]}</h2><p>${esc(c.workflows[1])}</p>
+<h2>${c.ferramentas[0]}</h2><p>${esc(c.ferramentas[1])}</p>
+<h2>${c.formacao[0]}</h2>${c.formacao[1].map(([t, d]) => `<h3>${esc(t)}</h3><p>${esc(d)}</p>`).join('')}
+<h2>${c.idiomas[0]}</h2><p>${c.idiomas[1].map(esc).join(' · ')}</p>
+</body></html>`
+
 const b = await chromium.launch({ channel: 'msedge', headless: true })
 const p = await b.newPage()
 for (const [lingua, c] of Object.entries(CV)) {
@@ -151,5 +199,22 @@ for (const [lingua, c] of Object.entries(CV)) {
   await p.pdf({ path: path.join(DESTINO, `Tiago_Santos_CV_${lingua}.pdf`), format: 'A4', printBackground: true, preferCSSPageSize: true })
   await p.setViewportSize({ width: 794, height: 1123 })
   await p.screenshot({ path: path.join(AQUI, `cv-${lingua}.png`) })
+}
+const VARIANTES_DIR = path.join(AQUI, '..', '..', 'docs', 'cv')
+mkdirSync(VARIANTES_DIR, { recursive: true })
+for (const [lingua, c] of Object.entries(CV)) {
+  for (const [nome, v] of Object.entries(VARIANTES)) {
+    const cv = variante(c, lingua, v)
+    await p.setViewportSize({ width: 794, height: 1123 })
+    await p.setContent(html(cv), { waitUntil: 'load' })
+    const altura = await p.evaluate(() => document.querySelector('.colunas').getBoundingClientRect().bottom)
+    console.log(lingua, nome, 'fim do conteúdo (px, página = 1123):', Math.round(altura))
+    await p.pdf({ path: path.join(VARIANTES_DIR, `Tiago_Santos_CV_${lingua}_${nome}.pdf`), format: 'A4', printBackground: true, preferCSSPageSize: true })
+    await p.screenshot({ path: path.join(AQUI, `cv-${lingua}-${nome}.png`) })
+  }
+  await p.setContent(ats(c), { waitUntil: 'load' })
+  await p.pdf({ path: path.join(VARIANTES_DIR, `Tiago_Santos_CV_${lingua}_ATS.pdf`), format: 'A4', preferCSSPageSize: true })
+  await p.screenshot({ path: path.join(AQUI, `cv-${lingua}-ATS.png`), fullPage: true })
+  console.log(lingua, 'ATS gerado')
 }
 await b.close()

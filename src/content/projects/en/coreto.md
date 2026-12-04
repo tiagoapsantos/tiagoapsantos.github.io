@@ -1,6 +1,6 @@
 ---
 locale: en
-kind: Web platform with CMS · Personal project
+kind: Web platform with CMS · Own project
 title: Coreto
 translationKey: coreto
 caseStudy: true

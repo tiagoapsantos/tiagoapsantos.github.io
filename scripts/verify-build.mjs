@@ -38,7 +38,9 @@ for (const [locale, prefix] of [['pt', ''], ['en', 'en/']]) {
   for (const html of [home, list]) {
     assert.equal((html.match(/class="other-project"/g) || []).length, entries.length - highlights.length, 'other projects list in ' + locale); checks++;
   }
-  assert.ok(!home.includes('home-project-more'), 'filler card must not appear with an even grid'); checks++;
+  // The "All projects" filler card appears only when the home grid would otherwise be odd.
+  const gridCards = highlights.filter(entry => entry.slug !== 'pedro-pires').length;
+  assert.equal(home.includes('home-project-more'), gridCards % 2 === 1, 'filler card must match grid parity'); checks++;
   assert.ok(home.indexOf('featured-artist') < home.indexOf('class="home-project-card"')); checks++;
   for (const entry of entries.filter(entry => entry.caseStudy)) {
     assert.ok(existsSync(join('dist', prefix + 'projects', entry.slug, 'index.html')), 'missing case study ' + prefix + entry.slug); checks++;

@@ -1,6 +1,6 @@
 ---
 locale: pt
-kind: Projeto pessoal · Demonstração funcional
+kind: Projeto próprio · Demonstração funcional
 title: PRISMA — Painel de marketing
 caseStudy: true
 translationKey: marketing-dashboard

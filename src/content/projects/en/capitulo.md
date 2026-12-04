@@ -1,12 +1,12 @@
 ---
 locale: en
-kind: Web platform with CMS · Personal project
+kind: Web platform with CMS · Own project
 title: Capítulo
 translationKey: capitulo
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/capitulo-demo/
 sourceUrl: https://github.com/tiagoapsantos/capitulo-cms
-description: "A platform for gastronomic brotherhoods and their federation, with a management panel designed for non-technical users."
+description: "A platform for gastronomic societies and their federation, with a management panel designed for non-technical users."
 tags: ["Product", "CMS", "Non-technical users", "Claude Code"]
 stack: ["Next.js", "Payload CMS", "TypeScript", "SQLite"]
 video:
@@ -19,7 +19,7 @@ images:
   - src: /images/projects/capitulo-site.webp
     width: 1600
     height: 1160
-    alt: Home page of the Capítulo demo, with a stone village photograph, the platform introduction and the sample brotherhood websites.
+    alt: Home page of the Capítulo demo, with a stone village photograph, the platform introduction and the sample society websites.
   - src: /images/projects/capitulo-cms.webp
     width: 1600
     height: 1160
@@ -28,23 +28,23 @@ images:
 
 ## In short
 
-**Problem:** brotherhoods need a website and a way to publish chapters, events and news, but the people running them aren’t technical, and the federation needs everything in one place.
+**Problem:** societies need a website and a way to publish chapters, events and news, but the people running them aren’t technical, and the federation needs everything in one place.
 
-**Workflow:** I mapped the user profiles (brotherhood, federation, visitor), defined what each one can edit and designed a simple panel. Built with Claude Code, with tested access rules.
+**Workflow:** I mapped the user profiles (society, federation, visitor), defined what each one can edit and designed a simple panel. Built with Claude Code, with tested access rules.
 
-**Result:** a platform for multiple brotherhoods, with search, a calendar and a management panel.
+**Result:** a platform for multiple societies, with search, a calendar and a management panel.
 
 ## Context and goal
 
-Capítulo is a personal portfolio project: a platform where each gastronomic brotherhood (confraria) has its own website, all managed from a single panel. The sites are updated by volunteer board members, so the panel had to be simple. All organisations, products and content shown are fictional; photographs come from Unsplash.
+Capítulo is a personal portfolio project: a platform where each gastronomic society (confraria) has its own website, all managed from a single panel. The sites are updated by volunteer board members, so the panel had to be simple. All organisations, products and content shown are fictional; photographs come from Unsplash.
 
 ## Features
 
-Each brotherhood has a home page, news, ceremonies and events with a programme, the product it promotes, recipes, galleries, governing bodies, documents and contacts, with its own colour and emblem. The federation site automatically gathers the events shared by every brotherhood into a common calendar. The panel offers shortcuts to the most common tasks, drafts, a "View on site" button and a short manual.
+Each society has a home page, news, ceremonies and events with a programme, the product it promotes, recipes, galleries, governing bodies, documents and contacts, with its own colour and emblem. The federation site automatically gathers the events shared by every society into a common calendar. The panel offers shortcuts to the most common tasks, drafts, a "View on site" button and a short manual.
 
 ## Technical decisions
 
-Next.js and Payload CMS in a single project, with the official multi-tenant plugin: each organisation is a tenant and its content is kept separate. There are four roles (administrator, federation manager, brotherhood manager and editor) with access rules checked by a script. The panel was translated into European Portuguese. The public site has no forms or visitor accounts, which keeps personal data to a minimum and allows a static version to be generated.
+Next.js and Payload CMS in a single project, with the official multi-tenant plugin: each organisation is a tenant and its content is kept separate. There are four roles (administrator, federation manager, society manager and editor) with access rules checked by a script. The panel was translated into European Portuguese. The public site has no forms or visitor accounts, which keeps personal data to a minimum and allows a static version to be generated.
 
 ## Search, calendar and sharing
 

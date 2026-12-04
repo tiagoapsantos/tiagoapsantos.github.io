@@ -1,6 +1,6 @@
 ---
 locale: pt
-kind: Ferramenta web · Projeto pessoal
+kind: Ferramenta web · Projeto próprio
 title: Cartaz
 translationKey: cartaz
 caseStudy: true

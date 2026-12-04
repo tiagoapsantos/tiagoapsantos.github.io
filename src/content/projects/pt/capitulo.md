@@ -1,6 +1,6 @@
 ---
 locale: pt
-kind: Plataforma web com CMS · Projeto pessoal
+kind: Plataforma web com CMS · Projeto próprio
 title: Capítulo
 translationKey: capitulo
 caseStudy: true

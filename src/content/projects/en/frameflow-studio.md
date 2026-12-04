@@ -1,6 +1,6 @@
 ---
 locale: en
-kind: Local prototype · Personal project
+kind: Local prototype · Own project
 title: FrameFlow Studio
 translationKey: frameflow-studio
 caseStudy: true

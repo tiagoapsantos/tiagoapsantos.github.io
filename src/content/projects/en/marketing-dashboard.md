@@ -1,6 +1,6 @@
 ---
 locale: en
-kind: Personal project · Functional demonstration
+kind: Own project · Functional demonstration
 title: PRISMA — Marketing Dashboard
 caseStudy: true
 translationKey: marketing-dashboard

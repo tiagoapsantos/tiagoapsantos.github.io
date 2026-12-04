@@ -1,6 +1,6 @@
 ---
 locale: en
-kind: Web tool · Personal project
+kind: Web tool · Own project
 title: Cartaz
 translationKey: cartaz
 caseStudy: true

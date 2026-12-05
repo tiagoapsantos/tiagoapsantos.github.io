@@ -25,17 +25,19 @@ export async function getCaseStudyPages(locale: Locale) {
 }
 
 // Projetos em destaque (grelha), por esta ordem. Os restantes aparecem em "Outros projetos".
-export const highlightKeys = ['pedro-pires', 'ai-repositioning', 'pedro-pires-video', 'capitulo', 'cartaz', 'coreto', 'marketing-dashboard'];
+export const highlightKeys = ['pedro-pires', 'amolador-video', 'ai-repositioning', 'pedro-pires-video', 'capitulo', 'cartaz', 'coreto'];
 
 // Uma linha por projeto na lista "Outros projetos" (chave = translationKey ou slug).
 export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
   pt: {
+    'marketing-dashboard': 'painel de campanhas com 8 indicadores, filtros, gráficos e exportação CSV, com dados fictícios.',
     'frameflow-studio': 'ferramenta para animar imagens estáticas e exportar vídeo.',
     'smart-clinic-assistant': 'demonstração de gestão de pedidos com pesquisa, filtros e estados.',
     'business-website': 'site de 4 páginas para um atelier fictício, com formulário validado.',
     'content-assistant': 'ferramenta de planeamento editorial, do briefing ao calendário.',
   },
   en: {
+    'marketing-dashboard': 'a campaign dashboard with 8 metrics, filters, charts and CSV export, using fictional data.',
     'frameflow-studio': 'a tool that animates still images and exports video.',
     'smart-clinic-assistant': 'a request-management demo with search, filters and statuses.',
     'business-website': 'a four-page website for a fictional studio, with a validated form.',
@@ -45,7 +47,7 @@ export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
 
 export async function getProjects(locale: Locale) {
   const entries = await getCollection('projects', ({ data }) => data.locale === locale);
-  const order = [...highlightKeys, 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
+  const order = [...highlightKeys, 'marketing-dashboard', 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
   const position = (entry: (typeof entries)[number]) => {
     const key = entry.data.translationKey ?? entry.id.split('/').at(-1);
     const index = key ? order.indexOf(key) : -1;

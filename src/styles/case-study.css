@@ -51,3 +51,5 @@
 .case-study-pedro .case-study-gallery figure:last-child > div { max-width: 375px; margin-inline: auto; }
 
 .case-study-video video { display: block; width: 100%; height: auto; border: 1px solid var(--line); background: var(--wash); }
+/* Vídeo vertical (9:16): limita a altura ao ecrã e centra, em vez de ocupar a largura toda. */
+.case-study-video.is-vertical video { width: auto; max-width: 100%; max-height: 80vh; margin-inline: auto; }

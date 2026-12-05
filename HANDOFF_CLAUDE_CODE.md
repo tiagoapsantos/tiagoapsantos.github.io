@@ -1,6 +1,6 @@
 # Handoff para Claude Code — Portfolio de Tiago Santos
 
-Actualizado a 02/12/2026. Estado descrito: commit `b4753e6` («Remove projeto MyJobs do portfólio», 30/11/2026), igual a `origin/main`, com uma alteração por commitar (ver secção 4).
+Actualizado a 05/12/2026. Estado descrito: commit `d290db1` («Show vertical videos whole in the projects list», 05/12/2026), igual a `origin/main`, sem alterações por commitar além dos ficheiros que ficam fora do Git de propósito (secção 4).
 
 **Antes de qualquer alteração:** correr `git fetch`, `git status -sb` e `git log --oneline -5`. Entretanto posso ter trabalhado no Claude chat (handoff em `E:\Backup-Tiago\HANDOFF-portfolio-claude-chat.md`) e feito commits ou alterações locais. Se o Git não bater com este documento, vale o Git.
 
@@ -14,16 +14,19 @@ Actualizado a 02/12/2026. Estado descrito: commit `b4753e6` («Remove projeto My
 ## 2. Regras de trabalho (pedidas pelo Tiago)
 
 - Responder em português europeu.
-- Indicar o esforço estimado de cada tarefa.
+- Em cada tarefa, passo de plano ou sugestão, indicar só o effort level a pôr no Opus (low, medium ou high). Nunca estimativas em minutos. Poupar tokens sem perder qualidade.
+- Mostrar o texto proposto (PT e a tradução EN) antes de o aplicar.
+- Usar «vários anos» e nunca um número exacto de anos de experiência.
+- Ilustrações geradas com IA são sempre assinaladas como tal no texto.
 - Trabalhar num branch (`update/<tema>`) e não directamente em `main`; commit e push só com autorização explícita.
 - Qualquer mudança de texto ou rota existe em PT e em EN.
 - Nunca inventar resultados, clientes, números, experiência comercial nem integrações de IA. Demonstrações pessoais ficam assinaladas como tal. Pedro Pires é «Publicado», não «cliente».
 - Preservar nome, logótipo circular, favicons, tipografia, cores, design minimalista, navegação, rodapé e textos aprovados.
 - Testar PT e EN e os tamanhos de ecrã afectados (pelo menos desktop, 768 px e 375 px); se o browser não estiver disponível, dizê-lo.
 
-## 3. Posicionamento (aprovado a 30/11/2026)
+## 3. Posicionamento (revisto a 03/12/2026)
 
-- Título: «Designer e marketer com IA no processo.» Desenho e implemento workflows com Claude e Claude Code para produzir mais, mais rápido, sem perder qualidade nem identidade de marca.
+- Homepage: eyebrow «IA aplicada ao trabalho», título «Uso IA para fazer mais, em menos tempo.» Crio workflows com Claude e Claude Code que fazem o trabalho fluir. O foco é a procura de emprego (commits `969d93a` e `ab32321`, que também mexeram no CV).
 - Método «Como trabalho»: problema → processo → Claude executa → Tiago revê e valida.
 - A tecnologia é detalhe discreto: nos destaques, o campo `stack` mostra «Construído com Claude Code · …» no rodapé do estudo de caso e o cabeçalho mostra «Competências» em vez de «Tecnologias».
 - Pedro Pires: Tiago criou de raiz a identidade visual e o website; as ilustrações são de Pedro Pires.
@@ -31,17 +34,21 @@ Actualizado a 02/12/2026. Estado descrito: commit `b4753e6` («Remove projeto My
 
 ## 4. Estado actual
 
-- **Destaques** (`highlightKeys` em `src/data/projects.ts`): Pedro Pires, Capítulo, Cartaz, Coreto, PRISMA. Cada um tem «Em resumo» / «In short» (Problema, Workflow, Resultado).
-- **Outros projetos** (`otherProjectSummaries`, componente `OtherProjects.astro`): FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, Pauta. MyJobs foi retirado a 30/11.
+- **Destaques**, por esta ordem (`highlightKeys` em `src/data/projects.ts`): Pedro Pires (`pedro-pires`, também o destaque grande da homepage), O Último Amolador (`amolador-video`), Reposicionamento com IA (`ai-repositioning`), Vídeo Pedro Pires (`pedro-pires-video`), Capítulo, Cartaz, Coreto. Na lista de projetos, o 2.º lugar é o Amolador, a pedido do Tiago.
+- **Outros projetos** (`otherProjectSummaries`, componente `OtherProjects.astro`): PRISMA (passou para aqui a 05/12), FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, Pauta. MyJobs foi retirado a 30/11.
+- **Estudos de caso em vídeo:**
+  - Vídeo Pedro Pires (04/12): 24 s, 16:9 e 9:16, PT/EN, ilustrações do Pedro Pires com autorização. Ficheiros `public/videos/pedro-pires-video(-en).mp4`.
+  - O Último Amolador (05/12): livro fictício, 15 s, só 9:16, PT/EN, ilustrações geradas com IA (SVG desenhado pelo Claude Code). Ficheiros `public/videos/amolador-video(-en).mp4`. PT `/projects/video-amolador/`, EN `/en/projects/amolador-video/`.
+  - Vídeos verticais: a classe `is-vertical` (quando `video.height > video.width`) limita o vídeo a 80vh no estudo de caso (`CaseStudy.astro`, `case-study.css`) e mostra-o inteiro, com margens escuras, na lista de projetos (`projects/index.astro` PT/EN, `global.css`).
 - Imagens de partilha (`og:image` 1200×630) próprias por estudo de caso, geradas por `scripts/gerar-og.mjs`.
-- **Por commitar (02/12):** `src/content/projects/en/capitulo.md` troca «brotherhood(s)» por «society/societies» em todo o texto. Rever, validar e decidir se entra.
-- Todos os branches locais (`update/*`, `docs/handoff-20261129`) já estão integrados em `main` e podem ser apagados.
+- A alteração «brotherhood» → «society» em `capitulo.md` (EN) já está publicada.
+- Todos os branches locais `update/*` já estão integrados em `main` e podem ser apagados.
 - Fora do Git, de propósito: `CLAUDE.md`, `.claude/launch.json` (pré-visualização na porta 4321), `docs/pedro-captures/` (capturas em bruto, ignoradas).
 
 ## 5. Pendentes
 
-- Eyebrow da secção de áreas na homepage PT: ainda «Experiência e interesses profissionais» (proposta: «Experiência e contributo»; ver também o EN).
-- Por confirmar: nomes das escolas no CV EN no original; espaço entre o título e os botões no cartão 03 da página «Sobre».
+- **Vídeos (no FrameFlow Studio, secção 9):** o «Quatro Livros» não agradou ao Tiago e não é para publicar por agora. O Amolador ainda não tem versão 16:9.
+- Por confirmar (não revisto desde 02/12): nomes das escolas no CV EN no original; espaço entre o título e os botões no cartão 03 da página «Sobre».
 - `README.md` desactualizado (sete projectos, capturas antigas de Pedro Pires). Só actualizar se pedido.
 - Há dois handoffs no repositório: este e `docs/HANDOFF.md` (29/11, desactualizado). Propor ao Tiago ficar só com um.
 - Sem CSP (o GitHub Pages não permite cabeçalhos). Cerca de 270 KB de imagens sem uso em `public/images/`; apagar só com confirmação.
@@ -55,7 +62,7 @@ Actualizado a 02/12/2026. Estado descrito: commit `b4753e6` («Remove projeto My
 - `src/data/projects.ts`: ordem, destaques e outros projectos. O verificador lê `highlightKeys` daqui.
 - `src/components/CaseStudy.astro`: usa automaticamente `nome-800.webp` (ao lado da imagem original) em `srcset` quando existe.
 - `src/layouts/BaseLayout.astro`: metadados, canónico, hreflang, `og:image`; opção `noindex` (404).
-- `public/`: imagens (`images/projects/`, `galeria/`, `thumbnails/`), `videos/capitulo-painel.webm` (VP9), fontes WOFF2 locais, favicons, `cv/` (PDF PT/EN), `robots.txt`.
+- `public/`: imagens (`images/projects/`, `galeria/`, `thumbnails/`), vídeos (`videos/capitulo-painel.webm` em VP9; `pedro-pires-video*.mp4` e `amolador-video*.mp4` em H.264), fontes WOFF2 locais, favicons, `cv/` (PDF PT/EN), `robots.txt`.
 - `scripts/verify-build.mjs`: verifica páginas, traduções, destaques, sitemap, links e recursos locais.
 
 ## 7. Comandos (PowerShell)
@@ -81,7 +88,13 @@ O `-c diff.astextplain.binary=true` evita que o `diff --check` trate os PDFs com
 
 Publicar (só com autorização): commit no branch, integrar em `main`, `git push origin main` (nunca force). Confirmar depois o run do workflow para esse SHA e o site online. O GitHub Pages guarda ficheiros em cache 10 minutos.
 
-- O Git usa o GitHub CLI como gestor de credenciais (`E:\AI\gh\bin\gh.exe`). Para alterar `.github/workflows/`, o token precisa da permissão `workflow`: `gh auth login -h github.com -p https -s workflow -w`. Num Windows reinstalado, é preciso iniciar sessão de novo.
+- O `~/.gitconfig` aponta para o GitHub CLI como gestor de credenciais (`E:\AI\gh\bin\gh.exe`), mas esse ficheiro já não existe e o `git push` normal falha. Usar o Git Credential Manager:
+
+```powershell
+git -c "credential.https://github.com.helper=" -c credential.helper=manager push origin main
+```
+
+  Na primeira vez abre o login do GitHub no browser; depois fica guardado. Para alterar `.github/workflows/`, o token precisa da permissão `workflow`.
 
 ## 8. Notas técnicas
 
@@ -89,6 +102,19 @@ Publicar (só com autorização): commit no branch, integrar em `main`, `git pus
 - **Capturas:** Chrome headless com emulação de dispositivo pelo DevTools Protocol (`Emulation.setDeviceMetricsOverride` para 375 px; o `--window-size` não desce abaixo de ~500 px). `scripts/gerar-galeria.mjs` regrava as miniaturas de todos os projectos; repor com `git restore` as que não deviam mudar.
 - **Ao mudar a homepage do site Pedro Pires**, actualizar: `pedro-pires/home*.webp`, `pedro-pires/mobile.webp` (e a altura no Markdown PT/EN), `galeria/pedro-pires-home-*.webp` e `thumbnails/pedro-pires/home*.webp`.
 - **Imagens novas de estudo de caso:** WebP, com variante `-800.webp` para o `srcset`; conferir dimensões no frontmatter e textos alternativos PT/EN.
-- **Vídeo:** recodificar com ffmpeg (instalado via winget, `Gyan.FFmpeg`) em VP9, CRF 36, duas passagens. Apagar o `ffmpeg2pass-0.log` que fica na pasta.
+- **Vídeo:** ffmpeg instalado via winget (`Gyan.FFmpeg`). O painel do Capítulo está em VP9 (CRF 36, duas passagens; apagar o `ffmpeg2pass-0.log`). Os vídeos de estudo de caso em MP4: `ffmpeg -i in.mp4 -an -c:v libx264 -crf 25 -preset slow -pix_fmt yuv420p -movflags +faststart out.mp4` (cerca de 2 MB por 15–24 s). O vídeo substitui a segunda imagem do frontmatter; a primeira imagem deve ser horizontal (para vídeos verticais, uma composição com fotogramas).
+- **Miniaturas da homepage** (só destaques): `public/images/projects/thumbnails/<nome>.webp` 1200×525 e `<nome>-600.webp` 600×263, a partir da primeira imagem.
+- `scripts/gerar-og.mjs` e `scripts/gerar-galeria.mjs` regravam as imagens de todos os projectos: repor com `git checkout --` as que não deviam mudar.
 
-**Próxima acção:** confirmar o estado Git, rever a alteração por commitar em `capitulo.md` e perguntar ao Tiago a próxima tarefa.
+## 9. Vídeos no FrameFlow Studio
+
+Os vídeos são feitos em `E:\Backup-Tiago\Projetos\frameflow-studio` (projecto próprio, com `CLAUDE.md` e handoff próprios). Cada entrega fica numa pasta nova em `entregas/`, que está fora do Git (imagens e vídeos privados; a única cópia está no disco `E:`). O código do FrameFlow tem 9 ficheiros alterados sem commit; commit só se o Tiago pedir.
+
+- `entregas/pedro-pires-ilustracao/`: vídeo Pedro Pires (publicado).
+- `entregas/o-ultimo-amolador/`: só o `video-1-cinematico.mjs` está aprovado (pastas `cinematico/` e `cinematico-en/`). As direcções de tipografia e colagem não foram aprovadas.
+- `entregas/quatro-livros/`: 4 livros fictícios com 12 ilustrações geradas com IA no Figma (gasta créditos de IA do Figma do Tiago: gerar uma imagem de cada vez e mostrar). Vídeo de 45 s feito, mas o Tiago não ficou satisfeito; não publicar.
+- `entregas/oito-contos/`: tentativa anterior, rejeitada.
+- `entregas/os-dialogos-*`: entregas anteriores do vídeo «Os Diálogos do Pechimperé». Não alterar nem apagar entregas aprovadas.
+- Renderizar: `node scripts/render-projeto.cjs <pasta> --force` e `node scripts/criar-frameflow.cjs <pasta> --force`, na raiz do FrameFlow.
+
+**Próxima acção:** confirmar o estado Git e perguntar ao Tiago a próxima tarefa.

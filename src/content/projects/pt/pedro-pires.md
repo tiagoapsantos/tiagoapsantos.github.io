@@ -57,3 +57,9 @@ A publicação no GitHub Pages é automatizada por GitHub Actions, com instalaç
 Foram verificados o comportamento dos filtros, a visualização ampliada, navegação por teclado, correspondência PT/EN e layouts até 320 px. A revisão técnica não equivale a testes com utilizadores ou a uma auditoria integral de acessibilidade.
 
 Este estudo documenta a implementação e o website publicado. Não apresenta resultados comerciais, métricas de visitantes ou testemunhos. As capturas seguintes são reais e foram obtidas no website público; não são mockups nem imagens geradas.
+
+## Como decido e revejo
+
+- **O que estava a travar:** transformar ilustrações e notas soltas numa presença online coesa e fácil de manter.
+- **O que acelerei com IA:** estruturação do código em Astro, variantes responsivas de imagem e verificações automáticas de build.
+- **O que validei manualmente:** fidelidade à identidade visual, seleção das obras com o ilustrador, ritmo de leitura e testes em desktop e mobile.

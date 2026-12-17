@@ -33,3 +33,9 @@ Esta demonstração pessoal (com **dados fictícios**) mostra uma estrutura prá
 ## O que este projeto demonstra
 
 Não substitui o critério editorial — organiza o trabalho repetitivo para que a equipa dedique tempo à estratégia, à revisão e ao que realmente diferencia a campanha.
+
+## Como decido e revejo
+
+- **O que estava a travar:** reescrever a mesma campanha do zero para redes sociais, e-mail, página e títulos.
+- **O que acelerei com IA:** estruturação das peças por canal a partir de um único briefing e regras de tom de voz.
+- **O que validei manualmente:** datas, horários, ausência de afirmações não verificadas, clareza da chamada à ação e adequação ao público.

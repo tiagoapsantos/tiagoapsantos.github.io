@@ -33,3 +33,9 @@ Esta demonstração pessoal (com **dados fictícios**) mostra um fluxo simples e
 ## O que este projeto demonstra
 
 Mostra como aplicar IA em tarefas repetitivas de gestão e operações sem abdicar do rigor: a estrutura é acelerada, mas os números e decisões continuam sob controlo humano.
+
+## Como decido e revejo
+
+- **O que estava a travar:** juntar notas dispersas da semana num resumo executivo claro para a gestão.
+- **O que acelerei com IA:** agrupamento automático em resultados, bloqueios e próximos passos.
+- **O que validei manualmente:** correspondência exacta dos números com os registos originais, responsáveis por cada bloqueio e prazos realistas.

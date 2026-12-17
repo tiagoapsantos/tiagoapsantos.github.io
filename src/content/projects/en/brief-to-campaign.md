@@ -33,3 +33,9 @@ This personal demo (using **fictional data**) shows a practical three-step struc
 ## What this project demonstrates
 
 It does not replace editorial judgement — it organises the repetitive groundwork so the team can focus on strategy, review and what makes the campaign stand out.
+
+## How I decide and review
+
+- **What was slowing things down:** rewriting the same campaign from scratch for social media, email, landing pages and headlines.
+- **What I sped up with AI:** drafting channel-specific pieces from a single structured brief and tone-of-voice rules.
+- **What I reviewed manually:** dates, times, absence of unverified claims, CTA clarity and audience fit.

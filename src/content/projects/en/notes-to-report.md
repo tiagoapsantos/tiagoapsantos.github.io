@@ -33,3 +33,9 @@ This personal demo (using **fictional data**) shows a simple three-step flow:
 ## What this project demonstrates
 
 It shows how to apply AI to repetitive management and operations tasks without sacrificing rigour: the structure is accelerated, while numbers and decisions remain under human control.
+
+## How I decide and review
+
+- **What was slowing things down:** pulling scattered weekly notes into a clear executive summary for management.
+- **What I sped up with AI:** automatic grouping into key outcomes, blockers and next steps.
+- **What I reviewed manually:** exact match of figures against source notes, clear owners for blockers and realistic deadlines.

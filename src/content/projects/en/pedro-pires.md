@@ -57,3 +57,9 @@ GitHub Pages deployment is automated through GitHub Actions, with dependency ins
 Category filtering, enlarged viewing, keyboard navigation, PT/EN page pairing and layouts down to 320 px were reviewed. Technical review does not replace user testing or a full accessibility audit.
 
 This study documents the implementation and published website. It makes no claims about commercial results, visitor metrics or testimonials. The following screenshots were captured from the real public website; they are not mockups or generated images.
+
+## How I decide and review
+
+- **What was slowing things down:** turning standalone illustrations and notes into a cohesive, easy-to-maintain web presence.
+- **What I sped up with AI:** Astro codebase scaffolding, responsive image variants and automated build checks.
+- **What I reviewed manually:** visual identity consistency, artwork selection with the illustrator, reading flow and desktop/mobile checks.

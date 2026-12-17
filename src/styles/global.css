@@ -408,6 +408,7 @@ h1 { max-width: 900px; margin-bottom: 27px; font-family: var(--display); font-si
 .profile-card-note h2 { margin-bottom: 0; }
 .profile-card-note p { margin: 0; }
 .profile-card-note .text-link { white-space: nowrap; }
+.profile-card-note .hero-actions { margin-top: 22px; }
 .contact-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(300px, .65fr); gap: 24px; padding-bottom: 42px; }
 .contact-feature, .contact-detail { position: relative; min-height: 380px; overflow: hidden; padding: clamp(28px, 4.5vw, 58px); border: 1px solid var(--line); border-radius: 3px; box-shadow: 0 12px 32px color-mix(in srgb, var(--ink) 5%, transparent); }
 .contact-feature { background: var(--wash); }

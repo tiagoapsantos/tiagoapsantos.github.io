@@ -582,3 +582,13 @@ div > .text-link, .section-link .text-link, .case-study-header > .text-link, .ca
 /* O que posso fazer: ligações para os projetos que servem de prova */
 .home-service-links { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 14px; }
 .home-service-links a { display: inline-flex; align-items: center; min-height: 44px; }
+/* Resumo em 30 segundos na página Sobre */
+.quick-summary { width: min(1380px, calc(100% - 80px)); max-width: none; margin-bottom: 24px; padding: 22px clamp(24px, 3.5vw, 44px); border: 1px solid var(--line); border-radius: 3px; background: var(--wash); }
+.quick-summary-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; margin-bottom: 10px; }
+.quick-summary-head p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+.quick-summary-head strong { color: var(--ink); font-weight: 600; }
+.quick-summary-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.quick-summary-links .text-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+@media (max-width: 900px) {
+  .quick-summary { width: min(100% - 36px, var(--page-width)); padding: 20px 24px; }
+}

@@ -52,8 +52,7 @@ Actualizado a 17/12/2026. Estado descrito: commit `a36e0dd` («Add concise FAQ s
 - Por confirmar (não revisto desde 02/12): nomes das escolas no CV EN no original.
 - Imagens `og:image`: `brief-to-campaign.jpg` e `notes-to-report.jpg` são cópias provisórias de `content-assistant.jpg` (correr `scripts/gerar-og.mjs` quando `@playwright/test` estiver disponível).
 - `README.md` desactualizado (sete projectos, capturas antigas de Pedro Pires). Só actualizar se pedido.
-- Há dois handoffs no repositório: este e `docs/HANDOFF.md` (29/11, desactualizado). Propor ao Tiago ficar só com um.
-- Sem CSP (o GitHub Pages não permite cabeçalhos). Cerca de 270 KB de imagens sem uso em `public/images/`; apagar só com confirmação.
+- Sem CSP (o GitHub Pages não permite cabeçalhos).
 - Não verificados: Lighthouse/Core Web Vitals, acessibilidade completa, links externos.
 
 ## 6. Arquitectura

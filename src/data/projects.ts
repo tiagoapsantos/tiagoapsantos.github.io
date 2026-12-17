@@ -36,6 +36,7 @@ export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
     'business-website': 'site de 4 páginas para um atelier fictício, com formulário validado.',
     'content-assistant': 'ferramenta de planeamento editorial, do briefing ao calendário.',
     'brief-to-campaign': 'ferramenta de demonstração que transforma um briefing e regras de tom de voz em peças multicanal prontas a rever, com dados fictícios.',
+    'notes-to-report': 'ferramenta de demonstração que transforma notas soltas de equipa num resumo executivo semanal estruturado, com dados fictícios.',
   },
   en: {
     'marketing-dashboard': 'a campaign dashboard with 8 metrics, filters, charts and CSV export, using fictional data.',
@@ -44,12 +45,13 @@ export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
     'business-website': 'a four-page website for a fictional studio, with a validated form.',
     'content-assistant': 'an editorial planning tool, from brief to calendar.',
     'brief-to-campaign': 'a demo tool that turns a brief and tone-of-voice rules into multi-channel campaign pieces ready for human review, using fictional data.',
+    'notes-to-report': 'a demo tool that turns raw team notes into a structured weekly executive summary, using fictional data.',
   },
 };
 
 export async function getProjects(locale: Locale) {
   const entries = await getCollection('projects', ({ data }) => data.locale === locale);
-  const order = [...highlightKeys, 'brief-to-campaign', 'marketing-dashboard', 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
+  const order = [...highlightKeys, 'brief-to-campaign', 'notes-to-report', 'marketing-dashboard', 'frameflow-studio', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
   const position = (entry: (typeof entries)[number]) => {
     const key = entry.data.translationKey ?? entry.id.split('/').at(-1);
     const index = key ? order.indexOf(key) : -1;

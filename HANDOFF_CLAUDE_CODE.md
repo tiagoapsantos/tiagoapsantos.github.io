@@ -1,6 +1,6 @@
 # Handoff para Claude Code — Portfolio de Tiago Santos
 
-Actualizado a 05/12/2026. Estado descrito: commit `d290db1` («Show vertical videos whole in the projects list», 05/12/2026), igual a `origin/main`, sem alterações por commitar além dos ficheiros que ficam fora do Git de propósito (secção 4).
+Actualizado a 17/12/2026. Estado descrito: commit `a36e0dd` («Add concise FAQ section to Contact page (PT/EN)», 17/12/2026), igual a `origin/main`, sem alterações por commitar além dos ficheiros que ficam fora do Git de propósito (secção 4).
 
 **Antes de qualquer alteração:** correr `git fetch`, `git status -sb` e `git log --oneline -5`. Entretanto posso ter trabalhado no Claude chat (handoff em `E:\Backup-Tiago\HANDOFF-portfolio-claude-chat.md`) e feito commits ou alterações locais. Se o Git não bater com este documento, vale o Git.
 
@@ -9,7 +9,7 @@ Actualizado a 05/12/2026. Estado descrito: commit `d290db1` («Show vertical vid
 - Portfolio profissional bilingue PT-PT (principal) e EN (`/en/`): https://tiagoapsantos.github.io/
 - Repositório: `https://github.com/tiagoapsantos/tiagoapsantos.github.io`, branch `main`. Cada push em `main` publica o site (`.github/workflows/deploy.yml`: `npm ci`, build, `verify-build.mjs`, deploy no GitHub Pages).
 - Pasta de trabalho: `E:\Backup-Tiago\Projetos\portfolio`. A pasta `E:\Projetos` foi só um restauro temporário e já não existe.
-- Projectos relacionados, independentes (não alterar sem instrução): `E:\Backup-Tiago\Projetos\pedro-pires-portfolio` (handoff próprio), `E:\Backup-Tiago\capitulo-cms`, `capitulo-demo`, `cartaz`, `cartaz-app`, `coreto`, `coreto-demo`, `coreto-landing`.
+- Projectos relacionados, independentes (não alterar sem instrução): `E:\Backup-Tiago\Projetos\pedro-pires-portfolio` (handoff próprio), `E:\Backup-Tiago\Projetos\brief-to-campaign` (https://tiagoapsantos.github.io/brief-to-campaign/), `E:\Backup-Tiago\Projetos\notes-to-report` (https://tiagoapsantos.github.io/notes-to-report/), `E:\Backup-Tiago\capitulo-cms`, `capitulo-demo`, `cartaz`, `cartaz-app`, `coreto`, `coreto-demo`, `coreto-landing`.
 
 ## 2. Regras de trabalho (pedidas pelo Tiago)
 
@@ -34,8 +34,9 @@ Actualizado a 05/12/2026. Estado descrito: commit `d290db1` («Show vertical vid
 
 ## 4. Estado actual
 
-- **Destaques**, por esta ordem (`highlightKeys` em `src/data/projects.ts`): Pedro Pires (`pedro-pires`, também o destaque grande da homepage), O Último Amolador (`amolador-video`), Reposicionamento com IA (`ai-repositioning`), Vídeo Pedro Pires (`pedro-pires-video`), Capítulo, Cartaz, Coreto. Na lista de projetos, o 2.º lugar é o Amolador, a pedido do Tiago.
-- **Outros projetos** (`otherProjectSummaries`, componente `OtherProjects.astro`): PRISMA (passou para aqui a 05/12), FrameFlow Studio, Smart Clinic Assistant, Forma & Grão, Pauta. MyJobs foi retirado a 30/11.
+- **Destaques**, por esta ordem (`highlightKeys` em `src/data/projects.ts`): Pedro Pires (`pedro-pires`, também o destaque grande da homepage), O Último Amolador (`amolador-video`), Reposicionamento com IA (`ai-repositioning`), Vídeo Pedro Pires (`pedro-pires-video`), Capítulo, FrameFlow Studio (`frameflow-studio`, com vídeo de exemplo de *O Último Amolador*).
+- **Outros projetos** (`otherProjectSummaries`, componente `OtherProjects.astro`): Do Briefing às Peças (`brief-to-campaign`), Notas → Relatório Semanal (`notes-to-report`), PRISMA (`marketing-dashboard`), Cartaz (`cartaz`), Coreto (`coreto`), Smart Clinic Assistant, Forma & Grão, Pauta. MyJobs foi retirado a 30/11.
+- **Melhorias para recrutadores/entrevistas (17/12):** bloco «Em 30 segundos» / «In 30 seconds» em `about.astro`, secção «Como decido e revejo» nos 3 estudos de caso principais (`pedro-pires`, `brief-to-campaign`, `notes-to-report`), secção «Perguntas frequentes» em `contact.astro` e correcções de espaçamento/quebra de e-mail em `global.css`.
 - **Estudos de caso em vídeo:**
   - Vídeo Pedro Pires (04/12): 24 s, 16:9 e 9:16, PT/EN, ilustrações do Pedro Pires com autorização. Ficheiros `public/videos/pedro-pires-video(-en).mp4`.
   - O Último Amolador (05/12): livro fictício, 15 s, só 9:16, PT/EN, ilustrações geradas com IA (SVG desenhado pelo Claude Code). Ficheiros `public/videos/amolador-video(-en).mp4`. PT `/projects/video-amolador/`, EN `/en/projects/amolador-video/`.
@@ -48,7 +49,8 @@ Actualizado a 05/12/2026. Estado descrito: commit `d290db1` («Show vertical vid
 ## 5. Pendentes
 
 - **Vídeos (no FrameFlow Studio, secção 9):** o «Quatro Livros» não agradou ao Tiago e não é para publicar por agora. O Amolador ainda não tem versão 16:9.
-- Por confirmar (não revisto desde 02/12): nomes das escolas no CV EN no original; espaço entre o título e os botões no cartão 03 da página «Sobre».
+- Por confirmar (não revisto desde 02/12): nomes das escolas no CV EN no original.
+- Imagens `og:image`: `brief-to-campaign.jpg` e `notes-to-report.jpg` são cópias provisórias de `content-assistant.jpg` (correr `scripts/gerar-og.mjs` quando `@playwright/test` estiver disponível).
 - `README.md` desactualizado (sete projectos, capturas antigas de Pedro Pires). Só actualizar se pedido.
 - Há dois handoffs no repositório: este e `docs/HANDOFF.md` (29/11, desactualizado). Propor ao Tiago ficar só com um.
 - Sem CSP (o GitHub Pages não permite cabeçalhos). Cerca de 270 KB de imagens sem uso em `public/images/`; apagar só com confirmação.

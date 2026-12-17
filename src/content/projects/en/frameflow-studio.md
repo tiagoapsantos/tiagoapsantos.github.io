@@ -7,6 +7,12 @@ caseStudy: true
 sourceUrl: https://github.com/tiagoapsantos/frameflow-studio
 description: "A tool that animates still images and exports video, with a visual editor, keyframes and a timeline. A local prototype I designed and built with Claude Code."
 tags: [React, TypeScript, Remotion, Konva, IndexedDB]
+video:
+  src: /videos/amolador-video-en.mp4
+  poster: /images/projects/amolador-video-vertical-en.webp
+  title: Example exported with FrameFlow Studio — vertical trailer for the fictional book The Last Knife Grinder (15 s, no audio).
+  width: 1080
+  height: 1920
 images:
   - src: /images/projects/frameflow-editor.webp
     width: 1459
@@ -20,7 +26,7 @@ images:
 
 ## Context and goal
 
-FrameFlow Studio is a personal portfolio demonstration exploring 2D animation from static images. It is not a commercial product, and there is no public web demo of the application. The source code is available on GitHub.
+FrameFlow Studio is a personal portfolio demonstration exploring 2D animation from static images. It is not a commercial product, and there is no public web demo of the application. The source code is available on GitHub. The video above is an example exported with the tool: the 15-second trailer for the fictional book *The Last Knife Grinder*, with AI-generated illustrations.
 
 ## Features
 

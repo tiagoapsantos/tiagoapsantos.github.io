@@ -7,6 +7,12 @@ caseStudy: true
 sourceUrl: https://github.com/tiagoapsantos/frameflow-studio
 description: "Ferramenta para animar imagens estáticas e exportar vídeo, com editor visual, keyframes e timeline. Protótipo local, concebido por mim e implementado com Claude Code."
 tags: [React, TypeScript, Remotion, Konva, IndexedDB]
+video:
+  src: /videos/amolador-video.mp4
+  poster: /images/projects/amolador-video-vertical.webp
+  title: Exemplo exportado no FrameFlow Studio — vídeo vertical de apresentação do livro fictício O Último Amolador (15 s, sem áudio).
+  width: 1080
+  height: 1920
 images:
   - src: /images/projects/frameflow-editor.webp
     width: 1459
@@ -20,7 +26,7 @@ images:
 
 ## Contexto e objetivo
 
-O FrameFlow Studio é um projeto pessoal de demonstração para portefólio que explora a criação de animações 2D a partir de imagens estáticas. Não é um produto comercial e não existe uma demonstração web pública da aplicação. O código-fonte está disponível no GitHub.
+O FrameFlow Studio é um projeto pessoal de demonstração para portefólio que explora a criação de animações 2D a partir de imagens estáticas. Não é um produto comercial e não existe uma demonstração web pública da aplicação. O código-fonte está disponível no GitHub. O vídeo acima é um exemplo exportado com a ferramenta: o trailer de 15 s do livro fictício *O Último Amolador*, com ilustrações geradas com IA.
 
 ## Funcionalidades
 

@@ -1,7 +1,7 @@
 ---
 locale: pt
 kind: Plataforma web com CMS · Projeto próprio
-title: Capítulo
+title: Portal das Confrarias
 translationKey: capitulo
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/capitulo-demo/

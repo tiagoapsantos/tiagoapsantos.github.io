@@ -1,7 +1,7 @@
 ---
 locale: pt
 kind: Prova de Conceito · Produto & IA
-title: AI Growth & Conversion Studio
+title: Growth Lab
 caseStudy: true
 translationKey: ai-growth-studio
 demoUrl: https://tiagoapsantos.github.io/ai-growth-studio/

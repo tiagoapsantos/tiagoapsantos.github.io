@@ -1,7 +1,7 @@
 ---
 locale: en
 kind: Web platform with CMS · Own project
-title: Capítulo
+title: Portal das Confrarias
 translationKey: capitulo
 caseStudy: true
 demoUrl: https://tiagoapsantos.github.io/capitulo-demo/
@@ -12,7 +12,7 @@ stack: ["Next.js", "Payload CMS", "TypeScript", "SQLite"]
 video:
   src: /videos/capitulo-painel.webm
   poster: /images/projects/galeria/capitulo-cms-1100.webp
-  title: Capítulo admin panel demo — open the home screen, create an event, publish it and see it on the site.
+  title: Portal das Confrarias admin panel demo — open the home screen, create an event, publish it and see it on the site.
   width: 1280
   height: 800
 images:

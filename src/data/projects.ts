@@ -25,11 +25,12 @@ export async function getCaseStudyPages(locale: Locale) {
 }
 
 // Projetos em destaque (grelha), por esta ordem. Os restantes aparecem em "Outros projetos".
-export const highlightKeys = ['pedro-pires', 'amolador-video', 'ai-repositioning', 'pedro-pires-video', 'capitulo', 'frameflow-studio'];
+export const highlightKeys = ['pedro-pires', 'amolador-video', 'ai-repositioning', 'ai-growth-studio', 'capitulo', 'frameflow-studio'];
 
 // Uma linha por projeto na lista "Outros projetos" (chave = translationKey ou slug).
 export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
   pt: {
+    'pedro-pires-video': 'vídeo de divulgação para o website e trabalho de ilustração de Pedro Pires.',
     'marketing-dashboard': 'painel de campanhas com 8 indicadores, filtros, gráficos e exportação CSV, com dados fictícios.',
     'coreto': 'plataforma web com CMS para o setor associativo.',
     'cartaz': 'ferramenta web para gerar cartazes e peças gráficas.',
@@ -40,6 +41,7 @@ export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
     'notes-to-report': 'ferramenta de demonstração que transforma notas soltas de equipa num resumo executivo semanal estruturado, com dados fictícios.',
   },
   en: {
+    'pedro-pires-video': 'promotional video for Pedro Pires’s website and illustration work.',
     'marketing-dashboard': 'a campaign dashboard with 8 metrics, filters, charts and CSV export, using fictional data.',
     'coreto': 'a web platform with a CMS for community associations.',
     'cartaz': 'a web tool for generating posters and graphic pieces.',
@@ -53,7 +55,7 @@ export const otherProjectSummaries: Record<Locale, Record<string, string>> = {
 
 export async function getProjects(locale: Locale) {
   const entries = await getCollection('projects', ({ data }) => data.locale === locale);
-  const order = [...highlightKeys, 'brief-to-campaign', 'notes-to-report', 'marketing-dashboard', 'cartaz', 'coreto', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
+  const order = [...highlightKeys, 'pedro-pires-video', 'brief-to-campaign', 'notes-to-report', 'marketing-dashboard', 'cartaz', 'coreto', 'smart-clinic-assistant', 'business-website', 'content-assistant'];
   const position = (entry: (typeof entries)[number]) => {
     const key = entry.data.translationKey ?? entry.id.split('/').at(-1);
     const index = key ? order.indexOf(key) : -1;

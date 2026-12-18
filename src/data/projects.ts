@@ -25,7 +25,7 @@ export async function getCaseStudyPages(locale: Locale) {
 }
 
 // Projetos em destaque (grelha), por esta ordem. Os restantes aparecem em "Outros projetos".
-export const highlightKeys = ['pedro-pires', 'amolador-video', 'ai-command-center', 'product-stage', 'ai-growth-studio', 'post-studio', 'capitulo', 'frameflow-studio'];
+export const highlightKeys = ['pedro-pires', 'amolador-video', 'ai-command-center', 'product-stage', 'ai-growth-studio', 'capitulo', 'post-studio', 'frameflow-studio'];
 
 // Uma linha por projeto na lista "Outros projetos" (chave = translationKey ou slug).
 export const otherProjectSummaries: Record<Locale, Record<string, string>> = {

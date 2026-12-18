@@ -1,6 +1,6 @@
 # Handoff para Claude Code — Portfolio de Tiago Santos
 
-Actualizado a 18/12/2026. Estado descrito: commit `0a60399` («fix: add OG share images for Growth Lab and Workflow Lab», 18/12/2026), igual a `origin/main`, sem alterações por commitar além dos ficheiros que ficam fora do Git de propósito (secção 4).
+Actualizado a 18/12/2026. Estado descrito: commit `1abae8d` («feat: add Post Studio to featured projects», 18/12/2026), igual a `origin/main`, sem alterações por commitar além dos ficheiros que ficam fora do Git de propósito (secção 4).
 
 **Antes de qualquer alteração:** correr `git fetch`, `git status -sb` e `git log --oneline -5`. Entretanto posso ter trabalhado no Claude chat (handoff em `E:\Backup-Tiago\HANDOFF-portfolio-claude-chat.md`) e feito commits ou alterações locais. Se o Git não bater com este documento, vale o Git.
 
@@ -9,7 +9,7 @@ Actualizado a 18/12/2026. Estado descrito: commit `0a60399` («fix: add OG share
 - Portfolio profissional bilingue PT-PT (principal) e EN (`/en/`): https://tiagoapsantos.github.io/
 - Repositório: `https://github.com/tiagoapsantos/tiagoapsantos.github.io`, branch `main`. Cada push em `main` publica o site (`.github/workflows/deploy.yml`: `npm ci`, build, `verify-build.mjs`, deploy no GitHub Pages).
 - Pasta de trabalho: `E:\Backup-Tiago\Projetos\portfolio`. A pasta `E:\Projetos` foi só um restauro temporário e já não existe.
-- Projectos relacionados, independentes (não alterar sem instrução): `E:\Backup-Tiago\Projetos\ai-growth-studio` (Growth Lab: https://tiagoapsantos.github.io/ai-growth-studio/), `E:\Backup-Tiago\Projetos\ai-command-center` (Workflow Lab: https://tiagoapsantos.github.io/ai-command-center/), `E:\Backup-Tiago\Projetos\pedro-pires-portfolio` (handoff próprio), `E:\Backup-Tiago\Projetos\brief-to-campaign` (https://tiagoapsantos.github.io/brief-to-campaign/), `E:\Backup-Tiago\Projetos\notes-to-report` (https://tiagoapsantos.github.io/notes-to-report/), `E:\Backup-Tiago\capitulo-cms`, `capitulo-demo` (Portal das Confrarias), `cartaz`, `cartaz-app`, `coreto`, `coreto-demo`, `coreto-landing`.
+- Projectos relacionados, independentes (não alterar sem instrução): `E:\Backup-Tiago\Projetos\ai-growth-studio` (Growth Lab: https://tiagoapsantos.github.io/ai-growth-studio/), `E:\Backup-Tiago\Projetos\ai-command-center` (Workflow Lab: https://tiagoapsantos.github.io/ai-command-center/), `E:\Backup-Tiago\Projetos\post-studio` (Post Studio: https://tiagoapsantos.github.io/post-studio/), `E:\Backup-Tiago\Projetos\pedro-pires-portfolio` (handoff próprio), `E:\Backup-Tiago\Projetos\brief-to-campaign` (https://tiagoapsantos.github.io/brief-to-campaign/), `E:\Backup-Tiago\Projetos\notes-to-report` (https://tiagoapsantos.github.io/notes-to-report/), `E:\Backup-Tiago\capitulo-cms`, `capitulo-demo` (Portal das Confrarias), `cartaz`, `cartaz-app`, `coreto`, `coreto-demo`, `coreto-landing`.
 
 ## 2. Regras de trabalho (pedidas pelo Tiago)
 
@@ -34,7 +34,7 @@ Actualizado a 18/12/2026. Estado descrito: commit `0a60399` («fix: add OG share
 
 ## 4. Estado actual
 
-- **Destaques**, por esta ordem (`highlightKeys` em `src/data/projects.ts`): Pedro Pires (`pedro-pires`, também o destaque grande da homepage), O Último Amolador (`amolador-video`), Workflow Lab (`ai-command-center`), Growth Lab (`ai-growth-studio`), Portal das Confrarias (`capitulo`), FrameFlow Studio (`frameflow-studio`, com vídeo de exemplo de *O Último Amolador*).
+- **Destaques**, por esta ordem (`highlightKeys` em `src/data/projects.ts`): Pedro Pires (`pedro-pires`, também o destaque grande da homepage), O Último Amolador (`amolador-video`), Workflow Lab (`ai-command-center`), Growth Lab (`ai-growth-studio`), Post Studio (`post-studio`), Portal das Confrarias (`capitulo`), FrameFlow Studio (`frameflow-studio`, com vídeo de exemplo de *O Último Amolador*).
 - **Outros projetos** (`otherProjectSummaries`, componente `OtherProjects.astro`): Reposicionamento com IA (`ai-repositioning`), Vídeo Pedro Pires (`pedro-pires-video`), Do Briefing às Peças (`brief-to-campaign`), Notas → Relatório Semanal (`notes-to-report`), PRISMA (`marketing-dashboard`), Cartaz (`cartaz`), Coreto (`coreto`), Smart Clinic Assistant, Forma & Grão, Pauta. MyJobs foi retirado a 30/11.
 - **Melhorias para recrutadores/entrevistas (17/12):** bloco «Em 30 segundos» / «In 30 seconds» em `about.astro`, secção «Como decido e revejo» nos 3 estudos de caso principais (`pedro-pires`, `brief-to-campaign`, `notes-to-report`), secção «Perguntas frequentes» em `contact.astro` e correcções de espaçamento/quebra de e-mail em `global.css`.
 - **Estudos de caso em vídeo:**

@@ -1,4 +1,4 @@
----
+﻿---
 import { render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/case-study.css';
@@ -36,11 +36,11 @@ const captureIntro = artistWebsite
   ? (english ? 'Real captures of the public demonstration in Portuguese, using fictional identities and preset messages. Open each image to inspect it at full size.' : 'Capturas reais da demonstração pública em português, com identidades fictícias e mensagens predefinidas. Abra cada imagem para a consultar no tamanho original.')
   : (english ? 'Real captures of the public demonstration in Portuguese, using demonstration data. Open each image to inspect it at full size.' : 'Capturas reais da demonstração pública em português, com dados de demonstração. Abra cada imagem para a consultar no tamanho original.');
 ---
-<BaseLayout locale={locale} active="projects" alternateHref={alternateHref} title={`${title} · ${english ? 'Case study' : 'Estudo de caso'}`} description={description} socialImage={ogImage} socialImageAlt={ogImage ? `${ogName} · ${english ? 'case study by Tiago Santos' : 'estudo de caso de Tiago Santos'}` : undefined}>
+<BaseLayout locale={locale} active="projects" alternateHref={alternateHref} title={`${title} · ${english ? 'Project' : 'Ver projeto'}`} description={description} socialImage={ogImage} socialImageAlt={ogImage ? `${ogName} · ${english ? 'Project by Tiago Santos' : 'Ver projeto de Tiago Santos'}` : undefined}>
   <article class:list={['case-study', artistWebsite && 'case-study-pedro']}>
     <header class="container case-study-header">
       <a class="text-link case-study-back" href={projectsHref}><span aria-hidden="true">←</span> {english ? 'All projects' : 'Todos os projetos'}</a>
-      <p class="eyebrow">{english ? 'Project / Case study' : 'Projeto / Estudo de caso'}</p>
+      <p class="eyebrow">{english ? 'Project / Project' : 'Projeto / Ver projeto'}</p>
       <h1>{title}</h1>
       <p class="page-intro">{description}</p>
       {(demoUrl || sourceUrl) && <div class="hero-actions">
@@ -54,8 +54,8 @@ const captureIntro = artistWebsite
       </dl>
     </header>
     <div class="container case-study-layout">
-      <nav class="case-study-index" aria-label={english ? 'In this case study' : 'Neste estudo de caso'}>
-        <p class="eyebrow">{english ? 'In this case study' : 'Neste estudo de caso'}</p>
+      <nav class="case-study-index" aria-label={english ? 'In this Project' : 'Neste Ver projeto'}>
+        <p class="eyebrow">{english ? 'In this Project' : 'Neste Ver projeto'}</p>
         <ol>{sections.map((heading) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}
           {images?.length && <li><a href="#screenshots">{english ? 'Interface in context' : 'Interface em contexto'}</a></li>}
         </ol>
@@ -85,7 +85,7 @@ const captureIntro = artistWebsite
     <footer class="container case-study-footer">
       <div>
         {stack && <p class="case-study-stack">{english ? 'Built with Claude Code' : 'Construído com Claude Code'} · {stack.join(', ')}</p>}
-        <p>{english ? 'Explore the other projects and case studies.' : 'Explore os restantes projetos e estudos de caso.'}</p>
+        <p>{english ? 'Explore the other projects and Projects.' : 'Explore os restantes projetos e Projetos.'}</p>
       </div>
       <a class="text-link" href={projectsHref}><span aria-hidden="true">←</span> {english ? 'Back to projects' : 'Regressar aos projetos'}</a>
     </footer>

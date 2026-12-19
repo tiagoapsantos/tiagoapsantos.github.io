@@ -27,3 +27,9 @@ images:
 **Solução:** criei uma interface estilo *workspace* com barra de comandos (`Cmd+K`) que filtra casos por intenção, mostra comparações diretas *Antes vs. Depois* e permite executar uma automação no próprio ecrã.
 
 **Resultado:** demonstração rápida (~74 kB gzip), sem backend, que prova valor operacional em segundos.
+
+## Decisões e revisão
+
+- **O que descartei:** menus tradicionais por categorias e chamadas a APIs externas que exigiriam chaves no cliente.
+- **Trade-off:** lógica determinística no frontend para garantir resposta instantânea, zero custos e segurança em alojamento estático.
+- **Controlo humano:** cada output gerado no sandbox inclui botão de cópia para revisão editorial antes de qualquer publicação.

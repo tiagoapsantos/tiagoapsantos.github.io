@@ -27,3 +27,9 @@ images:
 **Solution:** built a workspace-style interface with a `Cmd+K` command bar that filters cases by intent, shows direct *Before vs. After* comparisons, and lets visitors run an automation right on the page.
 
 **Result:** fast, zero-backend demo (~74 kB gzip) that proves operational value in seconds.
+
+## Decisions and review
+
+- **What I ruled out:** traditional category menus and external API calls that would expose keys on the client.
+- **Trade-off:** deterministic frontend logic to guarantee instant response, zero cost, and safe static hosting.
+- **Human review:** every sandbox output includes a one-click copy action for human editorial review before publishing.

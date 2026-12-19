@@ -27,3 +27,9 @@ images:
 **Solução:** criei uma Prova de Conceito interativa com estética editorial que adapta a mensagem ao perfil do visitante (*Recrutador*, *Fundador* ou *Cliente*), calcula ROI em tempo real e gera diagnósticos com variações A/B de *copy*.
 
 **Resultado:** aplicação leve (~75 kB gzip), segura para alojamento estático e pronta a demonstrar valor técnico e comercial em menos de 30 segundos.
+
+## Decisões e revisão
+
+- **O que descartei:** formulários longos de contacto e promessas genéricas iguais para todos os visitantes.
+- **Trade-off:** simulação transparente no cliente em vez de backend, mantendo foco total na clareza do funil e cálculo de ROI.
+- **Controlo humano:** as variações A/B e diagnósticos servem como ponto de partida editável, nunca como publicação automática.

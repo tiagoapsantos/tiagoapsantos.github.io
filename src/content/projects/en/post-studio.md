@@ -27,3 +27,9 @@ images:
 **Solution:** built a lightweight browser-based visual studio where users pick a format (*Instagram 4:5*, *LinkedIn 16:9*, *Story 9:16*), switch editorial palettes, edit copy live, and copy the full caption with hashtags in one click.
 
 **Result:** fast (~72 kB gzip), consistent tool ready to speed up daily social content production.
+
+## Decisions and review
+
+- **What I ruled out:** a cluttered editor with dozens of freeform controls that break brand consistency.
+- **Trade-off:** 3 curated editorial palettes and 3 fixed formats to guarantee legible contrast and visual hierarchy.
+- **Human review:** users edit headline, body, and CTA live and review the full caption before copying to social channels.

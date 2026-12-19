@@ -27,3 +27,9 @@ images:
 **Solução:** criei um estúdio visual leve no browser onde o utilizador escolhe o formato (*Instagram 4:5*, *LinkedIn 16:9*, *Story 9:16*), aplica uma paleta editorial, edita o texto em tempo real e copia a legenda com hashtags num clique.
 
 **Resultado:** ferramenta rápida (~72 kB gzip), consistente e pronta para acelerar a produção diária de conteúdos.
+
+## Decisões e revisão
+
+- **O que descartei:** um editor complexo com dezenas de controlos soltos que quebram a consistência da marca.
+- **Trade-off:** 3 paletas editoriais e 3 formatos fixos para garantir contraste legível e hierarquia visual em qualquer ecrã.
+- **Controlo humano:** o utilizador ajusta título, texto, CTA e revê a legenda completa antes de copiar para as redes sociais.
